@@ -1,6 +1,6 @@
 # AI Updates — June 2025
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -10,3 +10,4 @@ Logged days: **6**
 | [2025-06-04](./2025-06-04.md) | OpenAI slams court order to save all ChatGPT logs, including deleted chats emerged as a nota... |
 | [2025-06-05](./2025-06-05.md) | OpenThoughts published reproducible data recipes for training open-weight reasoning models. |
 | [2025-06-10](./2025-06-10.md) | OpenAI rolled out o3-pro for Pro users and API developers targeting high-compute math and co... |
+| [2025-06-11](./2025-06-11.md) | EchoLeak introduced 0-Click AI Vulnerability Enabling Data Exfiltration from 365 Copilot. |
