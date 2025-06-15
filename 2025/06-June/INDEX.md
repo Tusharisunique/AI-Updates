@@ -1,6 +1,6 @@
 # AI Updates — June 2025
 
-Logged days: **8**
+Logged days: **9**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -12,3 +12,4 @@ Logged days: **8**
 | [2025-06-10](./2025-06-10.md) | OpenAI rolled out o3-pro for Pro users and API developers targeting high-compute math and co |
 | [2025-06-11](./2025-06-11.md) | EchoLeak introduced 0-Click AI Vulnerability Enabling Data Exfiltration from 365 Copilot |
 | [2025-06-12](./2025-06-12.md) | Anthropic updated Claude Code CLI integrations for automated repository analysis and test re |
+| [2025-06-15](./2025-06-15.md) | Meta's Llama 3.1 can recall 42 percent of the first Harry Potter book |
