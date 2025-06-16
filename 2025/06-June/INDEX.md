@@ -1,6 +1,6 @@
 # AI Updates — June 2025
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -13,3 +13,4 @@ Logged days: **9**
 | [2025-06-11](./2025-06-11.md) | EchoLeak introduced 0-Click AI Vulnerability Enabling Data Exfiltration from 365 Copilot |
 | [2025-06-12](./2025-06-12.md) | Anthropic updated Claude Code CLI integrations for automated repository analysis and test re |
 | [2025-06-15](./2025-06-15.md) | Meta's Llama 3.1 can recall 42 percent of the first Harry Potter book |
+| [2025-06-16](./2025-06-16.md) | Accumulation of cognitive debt when using an AI assistant for essay writing task emerged as |
