@@ -1,6 +1,6 @@
 # AI Updates — June 2025
 
-Logged days: **12**
+Logged days: **13**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -16,3 +16,4 @@ Logged days: **12**
 | [2025-06-16](./2025-06-16.md) | Accumulation of cognitive debt when using an AI assistant for essay writing task emerged as |
 | [2025-06-18](./2025-06-18.md) | Is there a half-life for the success rates of AI agents |
 | [2025-06-19](./2025-06-19.md) | Andrej Karpathy introduced software in the era of AI |
+| [2025-06-23](./2025-06-23.md) | GitHub CEO introduced manual coding remains key despite AI boom |
