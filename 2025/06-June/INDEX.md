@@ -1,6 +1,6 @@
 # AI Updates — June 2025
 
-Logged days: **13**
+Logged days: **14**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -17,3 +17,4 @@ Logged days: **13**
 | [2025-06-18](./2025-06-18.md) | Is there a half-life for the success rates of AI agents |
 | [2025-06-19](./2025-06-19.md) | Andrej Karpathy introduced software in the era of AI |
 | [2025-06-23](./2025-06-23.md) | GitHub CEO introduced manual coding remains key despite AI boom |
+| [2025-06-24](./2025-06-24.md) | ChatGPT's enterprise success against Copilot fuels OpenAI/Microsoft rivalry emerged as a not |
