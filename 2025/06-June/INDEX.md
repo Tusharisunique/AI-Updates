@@ -1,6 +1,6 @@
 # AI Updates — June 2025
 
-Logged days: **14**
+Logged days: **15**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -18,3 +18,4 @@ Logged days: **14**
 | [2025-06-19](./2025-06-19.md) | Andrej Karpathy introduced software in the era of AI |
 | [2025-06-23](./2025-06-23.md) | GitHub CEO introduced manual coding remains key despite AI boom |
 | [2025-06-24](./2025-06-24.md) | ChatGPT's enterprise success against Copilot fuels OpenAI/Microsoft rivalry emerged as a not |
+| [2025-06-25](./2025-06-25.md) | GitHub Copilot expanded agent mode across VS Code with Model Context Protocol server support |
