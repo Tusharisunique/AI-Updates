@@ -1,6 +1,6 @@
 # AI Updates — June 2025
 
-Logged days: **16**
+Logged days: **17**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -20,3 +20,4 @@ Logged days: **16**
 | [2025-06-24](./2025-06-24.md) | ChatGPT's enterprise success against Copilot fuels OpenAI/Microsoft rivalry emerged as a not... |
 | [2025-06-25](./2025-06-25.md) | GitHub Copilot expanded agent mode across VS Code with Model Context Protocol server support. |
 | [2025-06-26](./2025-06-26.md) | AlphaGenome introduced AI for better understanding the genome. |
+| [2025-06-27](./2025-06-27.md) | Project Vend: Can Claude run a small shop? (And why does that matter?). |
