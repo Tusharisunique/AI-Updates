@@ -1,6 +1,6 @@
 # AI Updates — July 2025
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -10,3 +10,4 @@ Logged days: **6**
 | [2025-07-07](./2025-07-07.md) | Anthropic cut up millions of used books, and downloaded 7M pirated ones - judge |
 | [2025-07-08](./2025-07-08.md) | Meta published open evaluation suites for measuring long-horizon agentic tool calling |
 | [2025-07-09](./2025-07-09.md) | MCP-B introduced A Protocol for AI Browser Automation |
+| [2025-07-10](./2025-07-10.md) | Measuring the impact of AI on experienced open-source developer productivity |
