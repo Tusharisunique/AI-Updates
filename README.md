@@ -9,9 +9,10 @@ Curated daily log of AI model releases, research breakthroughs, and developer to
 
 ## Archive Coverage
 
-- **Active Days Logged:** 6
-- **Latest Entry:** 2025-06-10
+- **Active Days Logged:** 26
+- **Latest Entry:** 2025-07-13
 
 | Month | Logged Days | Index |
 | --- | --- | --- |
-| 2025 June | 6 | [2025/06-June](./2025/06-June/INDEX.md) |
+| 2025 June | 17 | [2025/06-June](./2025/06-June/INDEX.md) |
+| 2025 July | 9 | [2025/07-July](./2025/07-July/INDEX.md) |
