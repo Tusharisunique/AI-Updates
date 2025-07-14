@@ -1,6 +1,6 @@
 # AI Updates — July 2025
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -13,3 +13,4 @@ Logged days: **9**
 | [2025-07-10](./2025-07-10.md) | Measuring the impact of AI on experienced open-source developer productivity |
 | [2025-07-11](./2025-07-11.md) | Moonshot AI released Kimi K2, a 1-trillion-parameter open-weights Mixture-of-Experts coding |
 | [2025-07-13](./2025-07-13.md) | AI therapy bots fuel delusions and give dangerous advice, Stanford study finds |
+| [2025-07-14](./2025-07-14.md) | Cognition (Devin AI) to Acquire Windsurf |
