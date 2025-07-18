@@ -1,6 +1,6 @@
 # AI Updates — July 2025
 
-Logged days: **12**
+Logged days: **13**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -16,3 +16,4 @@ Logged days: **12**
 | [2025-07-14](./2025-07-14.md) | Cognition (Devin AI) to Acquire Windsurf |
 | [2025-07-15](./2025-07-15.md) | VLLM introduced disaggregated prefill-decode scheduling to cut tail latency on large MoE dep |
 | [2025-07-16](./2025-07-16.md) | LLM Daydreaming emerged as a notable AI industry update |
+| [2025-07-18](./2025-07-18.md) | Anthropic published MCP registry specifications to standardize local and remote server disco |
