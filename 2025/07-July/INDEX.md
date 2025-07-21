@@ -1,6 +1,6 @@
 # AI Updates — July 2025
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2025-07-18](./2025-07-18.md) | Anthropic published MCP registry specifications to standardize local and remote server disco |
 | [2025-07-19](./2025-07-19.md) | Death by AI emerged as a notable AI industry update |
 | [2025-07-20](./2025-07-20.md) | Coding with LLMs in the summer of 2025 - an update emerged as a notable AI industry update |
+| [2025-07-21](./2025-07-21.md) | AccountingBench introduced evaluating LLMs on real long-horizon business tasks |
