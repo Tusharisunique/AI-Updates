@@ -1,6 +1,6 @@
 # AI Updates — July 2025
 
-Logged days: **17**
+Logged days: **18**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -21,3 +21,4 @@ Logged days: **17**
 | [2025-07-20](./2025-07-20.md) | Coding with LLMs in the summer of 2025 - an update emerged as a notable AI industry update |
 | [2025-07-21](./2025-07-21.md) | AccountingBench introduced evaluating LLMs on real long-horizon business tasks |
 | [2025-07-22](./2025-07-22.md) | Alibaba Qwen team open-sourced Qwen3-Coder models tuned for repository-scale software engine |
+| [2025-07-23](./2025-07-23.md) | AI overviews cause massive drop in search clicks emerged as a notable AI industry update |
