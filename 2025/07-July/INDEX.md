@@ -1,6 +1,6 @@
 # AI Updates — July 2025
 
-Logged days: **20**
+Logged days: **21**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -24,3 +24,4 @@ Logged days: **20**
 | [2025-07-23](./2025-07-23.md) | AI overviews cause massive drop in search clicks emerged as a notable AI industry update |
 | [2025-07-24](./2025-07-24.md) | Two narratives about AI emerged as a notable AI industry update |
 | [2025-07-27](./2025-07-27.md) | Enough AI copilots, we need AI HUDs emerged as a notable AI industry update |
+| [2025-07-28](./2025-07-28.md) | Claude Code weekly rate limits emerged as a notable AI industry update |
