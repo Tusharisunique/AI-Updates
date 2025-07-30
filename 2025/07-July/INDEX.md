@@ -1,6 +1,6 @@
 # AI Updates — July 2025
 
-Logged days: **22**
+Logged days: **23**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -26,3 +26,4 @@ Logged days: **22**
 | [2025-07-27](./2025-07-27.md) | Enough AI copilots, we need AI HUDs emerged as a notable AI industry update. |
 | [2025-07-28](./2025-07-28.md) | Claude Code weekly rate limits emerged as a notable AI industry update. |
 | [2025-07-29](./2025-07-29.md) | Ollama added direct GGUF vision-language model streaming with reduced memory overhead. |
+| [2025-07-30](./2025-07-30.md) | Ollama's new app emerged as a notable AI industry update. |
