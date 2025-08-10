@@ -1,12 +1,13 @@
 # AI Updates — August 2025
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2025-08-01](./2025-08-01.md) | Anthropic revokes OpenAI's access to Claude emerged as a notable AI industry update. |
-| [2025-08-02](./2025-08-02.md) | WebGPU enables local LLM in the browser launched for demo site with AI chat. |
-| [2025-08-06](./2025-08-06.md) | I gave the AI arms and legs then it rejected me emerged as a notable AI industry update. |
-| [2025-08-07](./2025-08-07.md) | OpenAI officially launched GPT-5 with unified dynamic routing between fast responses and dee... |
-| [2025-08-08](./2025-08-08.md) | I want everything local introduced building my offline AI workspace. |
-| [2025-08-09](./2025-08-09.md) | How I code with AI on a budget/free emerged as a notable AI industry update. |
+| [2025-08-01](./2025-08-01.md) | Anthropic revokes OpenAI's access to Claude emerged as a notable AI industry update |
+| [2025-08-02](./2025-08-02.md) | WebGPU enables local LLM in the browser launched for demo site with AI chat |
+| [2025-08-06](./2025-08-06.md) | I gave the AI arms and legs then it rejected me emerged as a notable AI industry update |
+| [2025-08-07](./2025-08-07.md) | OpenAI officially launched GPT-5 with unified dynamic routing between fast responses and dee |
+| [2025-08-08](./2025-08-08.md) | I want everything local introduced building my offline AI workspace |
+| [2025-08-09](./2025-08-09.md) | How I code with AI on a budget/free emerged as a notable AI industry update |
+| [2025-08-10](./2025-08-10.md) | LLMs aren't world models emerged as a notable AI industry update |
