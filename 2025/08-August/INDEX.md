@@ -1,6 +1,6 @@
 # AI Updates — August 2025
 
-Logged days: **8**
+Logged days: **9**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -12,3 +12,4 @@ Logged days: **8**
 | [2025-08-09](./2025-08-09.md) | How I code with AI on a budget/free emerged as a notable AI industry update |
 | [2025-08-10](./2025-08-10.md) | LLMs aren't world models emerged as a notable AI industry update |
 | [2025-08-14](./2025-08-14.md) | Why LLMs can't really build software |
+| [2025-08-18](./2025-08-18.md) | DeepSeek released DeepSeek-V3.1 featuring hybrid thinking and non-thinking inference modes |
