@@ -1,6 +1,6 @@
 # AI Updates — August 2025
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -13,3 +13,4 @@ Logged days: **9**
 | [2025-08-10](./2025-08-10.md) | LLMs aren't world models emerged as a notable AI industry update |
 | [2025-08-14](./2025-08-14.md) | Why LLMs can't really build software |
 | [2025-08-18](./2025-08-18.md) | DeepSeek released DeepSeek-V3.1 featuring hybrid thinking and non-thinking inference modes |
+| [2025-08-19](./2025-08-19.md) | Warp sends a terminal session to LLM without user consent emerged as a notable AI industry u |
