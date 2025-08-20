@@ -1,6 +1,6 @@
 # AI Updates — August 2025
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -14,3 +14,4 @@ Logged days: **10**
 | [2025-08-14](./2025-08-14.md) | Why LLMs can't really build software |
 | [2025-08-18](./2025-08-18.md) | DeepSeek released DeepSeek-V3.1 featuring hybrid thinking and non-thinking inference modes |
 | [2025-08-19](./2025-08-19.md) | Warp sends a terminal session to LLM without user consent emerged as a notable AI industry u |
+| [2025-08-20](./2025-08-20.md) | Copilot broke audit logs, but Microsoft won't tell customers |
