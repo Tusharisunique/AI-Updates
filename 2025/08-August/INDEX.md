@@ -1,6 +1,6 @@
 # AI Updates — August 2025
 
-Logged days: **12**
+Logged days: **13**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -16,3 +16,4 @@ Logged days: **12**
 | [2025-08-19](./2025-08-19.md) | Warp sends a terminal session to LLM without user consent emerged as a notable AI industry u... |
 | [2025-08-20](./2025-08-20.md) | Copilot broke audit logs, but Microsoft won't tell customers. |
 | [2025-08-21](./2025-08-21.md) | AWS CEO says using AI to replace junior staff is 'Dumbest thing I've ever heard'. |
+| [2025-08-25](./2025-08-25.md) | Scamlexity: When agentic AI browsers get scammed. |
