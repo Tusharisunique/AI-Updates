@@ -1,6 +1,6 @@
 # AI Updates — August 2025
 
-Logged days: **14**
+Logged days: **15**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -18,3 +18,4 @@ Logged days: **14**
 | [2025-08-21](./2025-08-21.md) | AWS CEO says using AI to replace junior staff is 'Dumbest thing I've ever heard' |
 | [2025-08-25](./2025-08-25.md) | Scamlexity: When agentic AI browsers get scammed |
 | [2025-08-28](./2025-08-28.md) | Are OpenAI and Anthropic losing money on inference |
+| [2025-08-29](./2025-08-29.md) | An LLM is a lossy encyclopedia |
