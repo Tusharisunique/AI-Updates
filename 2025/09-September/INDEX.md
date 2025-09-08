@@ -1,6 +1,6 @@
 # AI Updates — September 2025
 
-Logged days: **5**
+Logged days: **6**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -9,3 +9,4 @@ Logged days: **5**
 | [2025-09-05](./2025-09-05.md) | Anthropic agrees to pay $1.5B to settle lawsuit with book authors emerged as a notable AI in... |
 | [2025-09-06](./2025-09-06.md) | AI surveillance should be banned while there is still time. |
 | [2025-09-07](./2025-09-07.md) | Using Claude Code to modernize a 25-year-old kernel driver emerged as a notable AI industry... |
+| [2025-09-08](./2025-09-08.md) | Cursor launched specialized tab-completion models trained on multi-edit developer trajectories. |
