@@ -1,6 +1,6 @@
 # AI Updates — September 2025
 
-Logged days: **8**
+Logged days: **9**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -12,3 +12,4 @@ Logged days: **8**
 | [2025-09-08](./2025-09-08.md) | Cursor launched specialized tab-completion models trained on multi-edit developer trajectories |
 | [2025-09-09](./2025-09-09.md) | Mistral raises 1.7B€, partners with ASML |
 | [2025-09-12](./2025-09-12.md) | OpenAI Grove emerged as a notable AI industry update |
+| [2025-09-13](./2025-09-13.md) | AI coding emerged as a notable AI industry update |
