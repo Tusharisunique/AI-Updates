@@ -1,6 +1,6 @@
 # AI Updates — September 2025
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -13,3 +13,4 @@ Logged days: **9**
 | [2025-09-09](./2025-09-09.md) | Mistral raises 1.7B€, partners with ASML |
 | [2025-09-12](./2025-09-12.md) | OpenAI Grove emerged as a notable AI industry update |
 | [2025-09-13](./2025-09-13.md) | AI coding emerged as a notable AI industry update |
+| [2025-09-14](./2025-09-14.md) | Gentoo AI Policy emerged as a notable AI industry update |
