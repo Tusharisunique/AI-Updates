@@ -1,16 +1,17 @@
 # AI Updates — September 2025
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2025-09-02](./2025-09-02.md) | The maths you need to start understanding LLMs emerged as a notable AI industry update. |
-| [2025-09-03](./2025-09-03.md) | Qwen3-Max-Preview debuted with expanded multilingual reasoning and long-context code synthesis. |
-| [2025-09-05](./2025-09-05.md) | Anthropic agrees to pay $1.5B to settle lawsuit with book authors emerged as a notable AI in... |
-| [2025-09-06](./2025-09-06.md) | AI surveillance should be banned while there is still time. |
-| [2025-09-07](./2025-09-07.md) | Using Claude Code to modernize a 25-year-old kernel driver emerged as a notable AI industry... |
-| [2025-09-08](./2025-09-08.md) | Cursor launched specialized tab-completion models trained on multi-edit developer trajectories. |
-| [2025-09-09](./2025-09-09.md) | Mistral raises 1.7B€, partners with ASML. |
-| [2025-09-12](./2025-09-12.md) | OpenAI Grove emerged as a notable AI industry update. |
-| [2025-09-13](./2025-09-13.md) | AI coding emerged as a notable AI industry update. |
-| [2025-09-14](./2025-09-14.md) | Gentoo AI Policy emerged as a notable AI industry update. |
+| [2025-09-02](./2025-09-02.md) | The maths you need to start understanding LLMs emerged as a notable AI industry update |
+| [2025-09-03](./2025-09-03.md) | Qwen3-Max-Preview debuted with expanded multilingual reasoning and long-context code synthesis |
+| [2025-09-05](./2025-09-05.md) | Anthropic agrees to pay $1.5B to settle lawsuit with book authors emerged as a notable AI in |
+| [2025-09-06](./2025-09-06.md) | AI surveillance should be banned while there is still time |
+| [2025-09-07](./2025-09-07.md) | Using Claude Code to modernize a 25-year-old kernel driver emerged as a notable AI industry |
+| [2025-09-08](./2025-09-08.md) | Cursor launched specialized tab-completion models trained on multi-edit developer trajectories |
+| [2025-09-09](./2025-09-09.md) | Mistral raises 1.7B€, partners with ASML |
+| [2025-09-12](./2025-09-12.md) | OpenAI Grove emerged as a notable AI industry update |
+| [2025-09-13](./2025-09-13.md) | AI coding emerged as a notable AI industry update |
+| [2025-09-14](./2025-09-14.md) | Gentoo AI Policy emerged as a notable AI industry update |
+| [2025-09-18](./2025-09-18.md) | Meta's live demo fails; "AI" recording plays before the actor takes the steps |
