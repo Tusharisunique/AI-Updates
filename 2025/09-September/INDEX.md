@@ -1,6 +1,6 @@
 # AI Updates — September 2025
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2025-09-13](./2025-09-13.md) | AI coding emerged as a notable AI industry update |
 | [2025-09-14](./2025-09-14.md) | Gentoo AI Policy emerged as a notable AI industry update |
 | [2025-09-18](./2025-09-18.md) | Meta's live demo fails; "AI" recording plays before the actor takes the steps |
+| [2025-09-19](./2025-09-19.md) | Mistral released Magistral 1.2 enhancing multimodal reasoning and structured JSON output rel |
