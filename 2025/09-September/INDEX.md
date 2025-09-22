@@ -1,6 +1,6 @@
 # AI Updates — September 2025
 
-Logged days: **14**
+Logged days: **15**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -18,3 +18,4 @@ Logged days: **14**
 | [2025-09-19](./2025-09-19.md) | Mistral released Magistral 1.2 enhancing multimodal reasoning and structured JSON output rel |
 | [2025-09-20](./2025-09-20.md) | If you are good at code review, you will be good at using AI agents |
 | [2025-09-21](./2025-09-21.md) | AI was supposed to help juniors shine |
+| [2025-09-22](./2025-09-22.md) | You did this with an AI and you do not understand what you're doing here |
