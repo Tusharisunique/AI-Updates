@@ -1,6 +1,6 @@
 # AI Updates — September 2025
 
-Logged days: **17**
+Logged days: **18**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -21,3 +21,4 @@ Logged days: **17**
 | [2025-09-22](./2025-09-22.md) | You did this with an AI and you do not understand what you're doing here |
 | [2025-09-23](./2025-09-23.md) | Getting AI to work in complex codebases emerged as a notable AI industry update |
 | [2025-09-24](./2025-09-24.md) | VLLM v0.10 stabilized speculative decoding pipelines for reasoning-heavy token generation |
+| [2025-09-28](./2025-09-28.md) | The AI coding trap emerged as a notable AI industry update |
