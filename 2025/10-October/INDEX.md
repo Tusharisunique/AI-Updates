@@ -1,12 +1,13 @@
 # AI Updates — October 2025
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2025-10-02](./2025-10-02.md) | OpenAI's H1 2025: $4.3B in income, $13.5B in loss emerged as a notable AI industry update |
-| [2025-10-03](./2025-10-03.md) | Google DeepMind introduced Gemini 2.5 Computer Use preview for browser UI navigation workflows |
-| [2025-10-07](./2025-10-07.md) | OpenAI DevDay unveiled AgentKit and Apps SDK for building embedded ChatGPT tool workflows |
-| [2025-10-08](./2025-10-08.md) | OpenAI, Nvidia fuel $1T AI market with web of circular deals emerged as a notable AI industr |
-| [2025-10-09](./2025-10-09.md) | A small number of samples can poison LLMs of any size |
-| [2025-10-12](./2025-10-12.md) | AdapTive-LeArning Speculator System (ATLAS): Faster LLM inference emerged as a notable AI in |
+| [2025-10-02](./2025-10-02.md) | OpenAI's H1 2025: $4.3B in income, $13.5B in loss emerged as a notable AI industry update. |
+| [2025-10-03](./2025-10-03.md) | Google DeepMind introduced Gemini 2.5 Computer Use preview for browser UI navigation workflows. |
+| [2025-10-07](./2025-10-07.md) | OpenAI DevDay unveiled AgentKit and Apps SDK for building embedded ChatGPT tool workflows. |
+| [2025-10-08](./2025-10-08.md) | OpenAI, Nvidia fuel $1T AI market with web of circular deals emerged as a notable AI industr... |
+| [2025-10-09](./2025-10-09.md) | A small number of samples can poison LLMs of any size. |
+| [2025-10-12](./2025-10-12.md) | AdapTive-LeArning Speculator System (ATLAS): Faster LLM inference emerged as a notable AI in... |
+| [2025-10-13](./2025-10-13.md) | America is getting an AI gold rush instead of a factory boom. |
