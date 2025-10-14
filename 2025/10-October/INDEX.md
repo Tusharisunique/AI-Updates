@@ -1,6 +1,6 @@
 # AI Updates — October 2025
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -11,3 +11,4 @@ Logged days: **7**
 | [2025-10-09](./2025-10-09.md) | A small number of samples can poison LLMs of any size. |
 | [2025-10-12](./2025-10-12.md) | AdapTive-LeArning Speculator System (ATLAS): Faster LLM inference emerged as a notable AI in... |
 | [2025-10-13](./2025-10-13.md) | America is getting an AI gold rush instead of a factory boom. |
+| [2025-10-14](./2025-10-14.md) | Beliefs that are true for regular software but false when applied to AI. |
