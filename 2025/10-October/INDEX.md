@@ -1,6 +1,6 @@
 # AI Updates — October 2025
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -13,3 +13,4 @@ Logged days: **9**
 | [2025-10-13](./2025-10-13.md) | America is getting an AI gold rush instead of a factory boom |
 | [2025-10-14](./2025-10-14.md) | Beliefs that are true for regular software but false when applied to AI |
 | [2025-10-15](./2025-10-15.md) | Anthropic released Claude Haiku 4.5 delivering near-Sonnet coding performance at low latency |
+| [2025-10-17](./2025-10-17.md) | Claude Skills are awesome, maybe a bigger deal than MCP |
