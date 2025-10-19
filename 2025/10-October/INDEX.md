@@ -1,6 +1,6 @@
 # AI Updates — October 2025
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2025-10-15](./2025-10-15.md) | Anthropic released Claude Haiku 4.5 delivering near-Sonnet coding performance at low latency... |
 | [2025-10-17](./2025-10-17.md) | Claude Skills are awesome, maybe a bigger deal than MCP. |
 | [2025-10-18](./2025-10-18.md) | AGI is not imminent, and LLMs are not the royal road to getting there. |
+| [2025-10-19](./2025-10-19.md) | OpenAI researcher announced GPT-5 math breakthrough that never happened. |
