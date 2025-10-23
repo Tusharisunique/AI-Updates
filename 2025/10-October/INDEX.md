@@ -1,6 +1,6 @@
 # AI Updates — October 2025
 
-Logged days: **14**
+Logged days: **15**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -18,3 +18,4 @@ Logged days: **14**
 | [2025-10-19](./2025-10-19.md) | OpenAI researcher announced GPT-5 math breakthrough that never happened |
 | [2025-10-20](./2025-10-20.md) | DeepSeek-OCR demonstrated visual-text compression for processing dense multi-page documents |
 | [2025-10-22](./2025-10-22.md) | Meta is axing 600 roles across its AI division |
+| [2025-10-23](./2025-10-23.md) | Armed police swarm student after AI mistakes bag of Doritos for a weapon emerged as a notabl |
