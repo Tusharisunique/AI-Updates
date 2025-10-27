@@ -1,6 +1,6 @@
 # AI Updates — October 2025
 
-Logged days: **18**
+Logged days: **19**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -22,3 +22,4 @@ Logged days: **18**
 | [2025-10-24](./2025-10-24.md) | GitHub launched Agent HQ to coordinate Copilot, Claude, and Codex coding agents inside repos... |
 | [2025-10-25](./2025-10-25.md) | AI, Wikipedia, and uncorrected machine translations of vulnerable languages emerged as a not... |
 | [2025-10-26](./2025-10-26.md) | I'm drowning in AI features I never asked for and I hate it emerged as a notable AI industry... |
+| [2025-10-27](./2025-10-27.md) | It's insulting to read AI-generated blog posts emerged as a notable AI industry update. |
