@@ -1,6 +1,6 @@
 # AI Updates — October 2025
 
-Logged days: **20**
+Logged days: **21**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -24,3 +24,4 @@ Logged days: **20**
 | [2025-10-26](./2025-10-26.md) | I'm drowning in AI features I never asked for and I hate it emerged as a notable AI industry |
 | [2025-10-27](./2025-10-27.md) | It's insulting to read AI-generated blog posts emerged as a notable AI industry update |
 | [2025-10-28](./2025-10-28.md) | Using AI to negotiate a $195k hospital bill down to $33k emerged as a notable AI industry up |
+| [2025-10-31](./2025-10-31.md) | How OpenAI uses complex and circular deals to fuel its multibillion-dollar rise emerged as a |
