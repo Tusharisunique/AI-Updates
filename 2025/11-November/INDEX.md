@@ -1,8 +1,9 @@
 # AI Updates — November 2025
 
-Logged days: **2**
+Logged days: **3**
 
 | Date | Lead Highlight |
 | --- | --- |
 | [2025-11-01](./2025-11-01.md) | Claude Code can debug low-level cryptography. |
 | [2025-11-02](./2025-11-02.md) | How I use every Claude Code feature emerged as a notable AI industry update. |
+| [2025-11-03](./2025-11-03.md) | AI's Dial-Up Era emerged as a notable AI industry update. |
