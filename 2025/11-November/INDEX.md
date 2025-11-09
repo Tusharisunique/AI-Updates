@@ -1,6 +1,6 @@
 # AI Updates — November 2025
 
-Logged days: **4**
+Logged days: **5**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -8,3 +8,4 @@ Logged days: **4**
 | [2025-11-02](./2025-11-02.md) | How I use every Claude Code feature emerged as a notable AI industry update |
 | [2025-11-03](./2025-11-03.md) | AI's Dial-Up Era emerged as a notable AI industry update |
 | [2025-11-06](./2025-11-06.md) | The trust collapse: Infinite AI content is awful |
+| [2025-11-09](./2025-11-09.md) | AI isn't replacing jobs |
