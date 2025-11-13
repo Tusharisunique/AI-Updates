@@ -1,6 +1,6 @@
 # AI Updates — November 2025
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -10,3 +10,4 @@ Logged days: **6**
 | [2025-11-06](./2025-11-06.md) | The trust collapse: Infinite AI content is awful |
 | [2025-11-09](./2025-11-09.md) | AI isn't replacing jobs |
 | [2025-11-10](./2025-11-10.md) | LLMs are steroids for your Dunning-Kruger |
+| [2025-11-13](./2025-11-13.md) | Nano Banana can be prompt engineered for nuanced AI image generation |
