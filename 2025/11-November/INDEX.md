@@ -1,6 +1,6 @@
 # AI Updates — November 2025
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -11,3 +11,4 @@ Logged days: **7**
 | [2025-11-09](./2025-11-09.md) | AI isn't replacing jobs |
 | [2025-11-10](./2025-11-10.md) | LLMs are steroids for your Dunning-Kruger |
 | [2025-11-13](./2025-11-13.md) | Nano Banana can be prompt engineered for nuanced AI image generation |
+| [2025-11-14](./2025-11-14.md) | AI World Clocks emerged as a notable AI industry update |
