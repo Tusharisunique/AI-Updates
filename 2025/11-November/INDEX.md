@@ -1,14 +1,15 @@
 # AI Updates — November 2025
 
-Logged days: **8**
+Logged days: **9**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2025-11-01](./2025-11-01.md) | Claude Code can debug low-level cryptography |
-| [2025-11-02](./2025-11-02.md) | How I use every Claude Code feature emerged as a notable AI industry update |
-| [2025-11-03](./2025-11-03.md) | AI's Dial-Up Era emerged as a notable AI industry update |
-| [2025-11-06](./2025-11-06.md) | The trust collapse: Infinite AI content is awful |
-| [2025-11-09](./2025-11-09.md) | AI isn't replacing jobs |
-| [2025-11-10](./2025-11-10.md) | LLMs are steroids for your Dunning-Kruger |
-| [2025-11-13](./2025-11-13.md) | Nano Banana can be prompt engineered for nuanced AI image generation |
-| [2025-11-14](./2025-11-14.md) | AI World Clocks emerged as a notable AI industry update |
+| [2025-11-01](./2025-11-01.md) | Claude Code can debug low-level cryptography. |
+| [2025-11-02](./2025-11-02.md) | How I use every Claude Code feature emerged as a notable AI industry update. |
+| [2025-11-03](./2025-11-03.md) | AI's Dial-Up Era emerged as a notable AI industry update. |
+| [2025-11-06](./2025-11-06.md) | The trust collapse: Infinite AI content is awful. |
+| [2025-11-09](./2025-11-09.md) | AI isn't replacing jobs. |
+| [2025-11-10](./2025-11-10.md) | LLMs are steroids for your Dunning-Kruger. |
+| [2025-11-13](./2025-11-13.md) | Nano Banana can be prompt engineered for nuanced AI image generation. |
+| [2025-11-14](./2025-11-14.md) | AI World Clocks emerged as a notable AI industry update. |
+| [2025-11-15](./2025-11-15.md) | Blocking LLM crawlers without JavaScript emerged as a notable AI industry update. |
