@@ -1,6 +1,6 @@
 # AI Updates — November 2025
 
-Logged days: **12**
+Logged days: **13**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -16,3 +16,4 @@ Logged days: **12**
 | [2025-11-16](./2025-11-16.md) | Anthropic's paper smells like bullshit emerged as a notable AI industry update. |
 | [2025-11-17](./2025-11-17.md) | Windows 11 adds AI agent that runs in background with access to personal folders. |
 | [2025-11-18](./2025-11-18.md) | Google launched Gemini 3 Pro alongside Antigravity agentic IDE workflows and Deep Think mode. |
+| [2025-11-19](./2025-11-19.md) | Europe is scaling back GDPR and relaxing AI laws. |
