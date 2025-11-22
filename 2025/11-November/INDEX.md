@@ -1,6 +1,6 @@
 # AI Updates — November 2025
 
-Logged days: **14**
+Logged days: **15**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -18,3 +18,4 @@ Logged days: **14**
 | [2025-11-18](./2025-11-18.md) | Google launched Gemini 3 Pro alongside Antigravity agentic IDE workflows and Deep Think mode |
 | [2025-11-19](./2025-11-19.md) | Europe is scaling back GDPR and relaxing AI laws |
 | [2025-11-21](./2025-11-21.md) | GPT-5.1-Codex-Max introduced context compaction for multi-million-token coding sessions |
+| [2025-11-22](./2025-11-22.md) | Terence Tao: At the Erdos problem website, AI assistance now becoming routine |
