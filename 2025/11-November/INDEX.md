@@ -1,6 +1,6 @@
 # AI Updates — November 2025
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2025-11-19](./2025-11-19.md) | Europe is scaling back GDPR and relaxing AI laws |
 | [2025-11-21](./2025-11-21.md) | GPT-5.1-Codex-Max introduced context compaction for multi-million-token coding sessions |
 | [2025-11-22](./2025-11-22.md) | Terence Tao: At the Erdos problem website, AI assistance now becoming routine |
+| [2025-11-23](./2025-11-23.md) | Three Years from GPT-3 to Gemini 3 emerged as a notable AI industry update |
