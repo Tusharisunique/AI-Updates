@@ -9,8 +9,8 @@ Curated daily log of AI model releases, research breakthroughs, and developer to
 
 ## Archive Coverage
 
-- **Active Days Logged:** 108
-- **Latest Entry:** 2025-11-16
+- **Active Days Logged:** 115
+- **Latest Entry:** 2025-11-24
 
 | Month | Logged Days | Index |
 | --- | --- | --- |
@@ -19,4 +19,4 @@ Curated daily log of AI model releases, research breakthroughs, and developer to
 | 2025 August | 17 | [2025/08-August](./2025/08-August/INDEX.md) |
 | 2025 September | 20 | [2025/09-September](./2025/09-September/INDEX.md) |
 | 2025 October | 21 | [2025/10-October](./2025/10-October/INDEX.md) |
-| 2025 November | 10 | [2025/11-November](./2025/11-November/INDEX.md) |
+| 2025 November | 17 | [2025/11-November](./2025/11-November/INDEX.md) |
