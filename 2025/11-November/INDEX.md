@@ -1,6 +1,6 @@
 # AI Updates — November 2025
 
-Logged days: **17**
+Logged days: **18**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -21,3 +21,4 @@ Logged days: **17**
 | [2025-11-22](./2025-11-22.md) | Terence Tao: At the Erdos problem website, AI assistance now becoming routine. |
 | [2025-11-23](./2025-11-23.md) | Three Years from GPT-3 to Gemini 3 emerged as a notable AI industry update. |
 | [2025-11-24](./2025-11-24.md) | Anthropic released Claude Opus 4.5 leading SWE-bench Verified with tighter token efficiency. |
+| [2025-11-25](./2025-11-25.md) | In leaked recording, Nvidia CEO says its insane managers aren't using AI enough. |
