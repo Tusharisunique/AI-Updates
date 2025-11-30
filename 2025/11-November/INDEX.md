@@ -1,6 +1,6 @@
 # AI Updates — November 2025
 
-Logged days: **19**
+Logged days: **20**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -23,3 +23,4 @@ Logged days: **19**
 | [2025-11-24](./2025-11-24.md) | Anthropic released Claude Opus 4.5 leading SWE-bench Verified with tighter token efficiency. |
 | [2025-11-25](./2025-11-25.md) | In leaked recording, Nvidia CEO says its insane managers aren't using AI enough. |
 | [2025-11-26](./2025-11-26.md) | OpenAI needs to raise at least $207B by 2030. |
+| [2025-11-30](./2025-11-30.md) | Writing a good Claude.md emerged as a notable AI industry update. |
