@@ -1,7 +1,8 @@
 # AI Updates — December 2025
 
-Logged days: **1**
+Logged days: **2**
 
 | Date | Lead Highlight |
 | --- | --- |
 | [2025-12-01](./2025-12-01.md) | DeepSeek released DeepSeek-V3.2 and V3.2-Speciale achieving gold-medal performance on IMO be |
+| [2025-12-02](./2025-12-02.md) | Anthropic acquires Bun |
