@@ -1,6 +1,6 @@
 # AI Updates — December 2025
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -11,3 +11,4 @@ Logged days: **7**
 | [2025-12-05](./2025-12-05.md) | Gemini 3 Pro introduced the frontier of vision AI |
 | [2025-12-06](./2025-12-06.md) | YouTube caught making AI-edits to videos and adding misleading AI summaries emerged as a not |
 | [2025-12-09](./2025-12-09.md) | Mistral AI launched Devstral 2 open-weights coding models alongside Mistral Vibe CLI |
+| [2025-12-10](./2025-12-10.md) | Getting a Gemini API key is an exercise in frustration |
