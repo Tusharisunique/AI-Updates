@@ -1,6 +1,6 @@
 # AI Updates — December 2025
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -13,3 +13,4 @@ Logged days: **9**
 | [2025-12-09](./2025-12-09.md) | Mistral AI launched Devstral 2 open-weights coding models alongside Mistral Vibe CLI |
 | [2025-12-10](./2025-12-10.md) | Getting a Gemini API key is an exercise in frustration |
 | [2025-12-11](./2025-12-11.md) | OpenAI released GPT-5.2 targeting professional spreadsheet, presentation, and multi-step kno |
+| [2025-12-16](./2025-12-16.md) | 8M users' AI conversations sold for profit by "privacy" extensions emerged as a notable AI i |
