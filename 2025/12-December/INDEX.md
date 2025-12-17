@@ -1,6 +1,6 @@
 # AI Updates — December 2025
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -14,3 +14,4 @@ Logged days: **10**
 | [2025-12-10](./2025-12-10.md) | Getting a Gemini API key is an exercise in frustration |
 | [2025-12-11](./2025-12-11.md) | OpenAI released GPT-5.2 targeting professional spreadsheet, presentation, and multi-step kno |
 | [2025-12-16](./2025-12-16.md) | 8M users' AI conversations sold for profit by "privacy" extensions emerged as a notable AI i |
+| [2025-12-17](./2025-12-17.md) | Google released Gemini 3 Flash bringing frontier reasoning speed to Search AI Mode and devel |
