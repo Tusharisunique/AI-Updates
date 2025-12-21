@@ -1,6 +1,6 @@
 # AI Updates — December 2025
 
-Logged days: **13**
+Logged days: **14**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -17,3 +17,4 @@ Logged days: **13**
 | [2025-12-17](./2025-12-17.md) | Google released Gemini 3 Flash bringing frontier reasoning speed to Search AI Mode and devel... |
 | [2025-12-18](./2025-12-18.md) | Anthropic published Agent Skills as an open cross-platform specification for modular agent c... |
 | [2025-12-19](./2025-12-19.md) | LLM Year in Review emerged as a notable AI industry update. |
+| [2025-12-21](./2025-12-21.md) | Measuring AI Ability to Complete Long Tasks emerged as a notable AI industry update. |
