@@ -1,6 +1,6 @@
 # AI Updates — December 2025
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2025-12-19](./2025-12-19.md) | LLM Year in Review emerged as a notable AI industry update |
 | [2025-12-21](./2025-12-21.md) | Measuring AI Ability to Complete Long Tasks emerged as a notable AI industry update |
 | [2025-12-22](./2025-12-22.md) | Flock Exposed Its AI-Powered Cameras to the Internet |
+| [2025-12-23](./2025-12-23.md) | Local AI is driving the biggest change in laptops in decades |
