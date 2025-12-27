@@ -1,6 +1,6 @@
 # AI Updates — December 2025
 
-Logged days: **16**
+Logged days: **17**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -20,3 +20,4 @@ Logged days: **16**
 | [2025-12-21](./2025-12-21.md) | Measuring AI Ability to Complete Long Tasks emerged as a notable AI industry update |
 | [2025-12-22](./2025-12-22.md) | Flock Exposed Its AI-Powered Cameras to the Internet |
 | [2025-12-23](./2025-12-23.md) | Local AI is driving the biggest change in laptops in decades |
+| [2025-12-27](./2025-12-27.md) | VSCode rebrands as "The open source AI code editor" |
