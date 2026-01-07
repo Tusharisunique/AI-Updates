@@ -1,10 +1,11 @@
 # AI Updates — January 2026
 
-Logged days: **4**
+Logged days: **5**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-01-01](./2026-01-01.md) | Building an internal agent introduced code-driven vs. LLM-driven workflows. |
-| [2026-01-02](./2026-01-02.md) | The creator of Claude Code's Claude setup emerged as a notable AI industry update. |
-| [2026-01-03](./2026-01-03.md) | IQuest-Coder: A new open-source code model beats Claude Sonnet 4.5 and GPT 5.1. |
-| [2026-01-04](./2026-01-04.md) | Claude Code On-the-Go emerged as a notable AI industry update. |
+| [2026-01-01](./2026-01-01.md) | Building an internal agent introduced code-driven vs. LLM-driven workflows |
+| [2026-01-02](./2026-01-02.md) | The creator of Claude Code's Claude setup emerged as a notable AI industry update |
+| [2026-01-03](./2026-01-03.md) | IQuest-Coder: A new open-source code model beats Claude Sonnet 4.5 and GPT 5.1 |
+| [2026-01-04](./2026-01-04.md) | Claude Code On-the-Go emerged as a notable AI industry update |
+| [2026-01-07](./2026-01-07.md) | Dell admits consumers don't care about AI PCs emerged as a notable AI industry update |
