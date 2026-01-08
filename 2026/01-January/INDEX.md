@@ -1,6 +1,6 @@
 # AI Updates — January 2026
 
-Logged days: **5**
+Logged days: **6**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -9,3 +9,4 @@ Logged days: **5**
 | [2026-01-03](./2026-01-03.md) | IQuest-Coder: A new open-source code model beats Claude Sonnet 4.5 and GPT 5.1 |
 | [2026-01-04](./2026-01-04.md) | Claude Code On-the-Go emerged as a notable AI industry update |
 | [2026-01-07](./2026-01-07.md) | Dell admits consumers don't care about AI PCs emerged as a notable AI industry update |
+| [2026-01-08](./2026-01-08.md) | How to code Claude Code in 200 lines of code emerged as a notable AI industry update |
