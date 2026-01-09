@@ -1,6 +1,6 @@
 # AI Updates — January 2026
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -10,3 +10,4 @@ Logged days: **6**
 | [2026-01-04](./2026-01-04.md) | Claude Code On-the-Go emerged as a notable AI industry update |
 | [2026-01-07](./2026-01-07.md) | Dell admits consumers don't care about AI PCs emerged as a notable AI industry update |
 | [2026-01-08](./2026-01-08.md) | How to code Claude Code in 200 lines of code emerged as a notable AI industry update |
+| [2026-01-09](./2026-01-09.md) | Anthropic blocks third-party use of Claude Code subscriptions emerged as a notable AI indust |
