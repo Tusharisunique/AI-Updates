@@ -1,6 +1,6 @@
 # AI Updates — January 2026
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -14,3 +14,4 @@ Logged days: **10**
 | [2026-01-10](./2026-01-10.md) | Developers open-sourced I used Claude Code to discover connections between 100 books |
 | [2026-01-12](./2026-01-12.md) | OpenAI shipped real-time structured streaming improvements across the Responses API |
 | [2026-01-13](./2026-01-13.md) | AI generated music barred from Bandcamp emerged as a notable AI industry update |
+| [2026-01-14](./2026-01-14.md) | Claude Cowork exfiltrates files emerged as a notable AI industry update |
