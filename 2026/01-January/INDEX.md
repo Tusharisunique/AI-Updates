@@ -1,6 +1,6 @@
 # AI Updates — January 2026
 
-Logged days: **13**
+Logged days: **14**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -17,3 +17,4 @@ Logged days: **13**
 | [2026-01-14](./2026-01-14.md) | Claude Cowork exfiltrates files emerged as a notable AI industry update |
 | [2026-01-15](./2026-01-15.md) | LLM Structured Outputs Handbook emerged as a notable AI industry update |
 | [2026-01-16](./2026-01-16.md) | Hugging Face Hub introduced standardized eval cards for reproducible agent benchmark reporting |
+| [2026-01-17](./2026-01-17.md) | The Risks of AI in Schools Outweigh the Benefits, Report Says |
