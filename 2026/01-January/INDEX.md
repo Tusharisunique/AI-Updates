@@ -1,6 +1,6 @@
 # AI Updates — January 2026
 
-Logged days: **18**
+Logged days: **19**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -22,3 +22,4 @@ Logged days: **18**
 | [2026-01-21](./2026-01-21.md) | DeepSeek published sparse attention kernel optimizations cutting long-context prefill memory |
 | [2026-01-22](./2026-01-22.md) | I was banned from Claude for scaffolding a Claude.md file |
 | [2026-01-23](./2026-01-23.md) | Proton spam and the AI consent problem emerged as a notable AI industry update |
+| [2026-01-24](./2026-01-24.md) | Claude Code's new hidden feature: Swarms emerged as a notable AI industry update |
