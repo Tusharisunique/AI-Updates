@@ -1,6 +1,6 @@
 # AI Updates — January 2026
 
-Logged days: **20**
+Logged days: **21**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -24,3 +24,4 @@ Logged days: **20**
 | [2026-01-23](./2026-01-23.md) | Proton spam and the AI consent problem emerged as a notable AI industry update. |
 | [2026-01-24](./2026-01-24.md) | Claude Code's new hidden feature: Swarms emerged as a notable AI industry update. |
 | [2026-01-28](./2026-01-28.md) | Please don't say mean things about the AI I just invested a billion dollars in. |
+| [2026-01-29](./2026-01-29.md) | Claude Code daily benchmarks for degradation tracking emerged as a notable AI industry update. |
