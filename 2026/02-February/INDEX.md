@@ -1,10 +1,11 @@
 # AI Updates — February 2026
 
-Logged days: **4**
+Logged days: **5**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-02-01](./2026-02-01.md) | My iPhone 16 Pro Max produces garbage output when running MLX LLMs emerged as a notable AI i... |
-| [2026-02-02](./2026-02-02.md) | Claude Code is suddenly everywhere inside Microsoft. |
-| [2026-02-03](./2026-02-03.md) | LLMs as the new high level language emerged as a notable AI industry update. |
-| [2026-02-07](./2026-02-07.md) | The AI boom is causing shortages everywhere else. |
+| [2026-02-01](./2026-02-01.md) | My iPhone 16 Pro Max produces garbage output when running MLX LLMs emerged as a notable AI i |
+| [2026-02-02](./2026-02-02.md) | Claude Code is suddenly everywhere inside Microsoft |
+| [2026-02-03](./2026-02-03.md) | LLMs as the new high level language emerged as a notable AI industry update |
+| [2026-02-07](./2026-02-07.md) | The AI boom is causing shortages everywhere else |
+| [2026-02-11](./2026-02-11.md) | Claude Code is being dumbed down |
