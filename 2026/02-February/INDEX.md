@@ -1,6 +1,6 @@
 # AI Updates — February 2026
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -11,3 +11,4 @@ Logged days: **7**
 | [2026-02-11](./2026-02-11.md) | Claude Code is being dumbed down |
 | [2026-02-12](./2026-02-12.md) | An AI agent published a hit piece on me |
 | [2026-02-14](./2026-02-14.md) | Google expanded Gemini 3 Deep Think updates for scientific simulation and math verification |
+| [2026-02-15](./2026-02-15.md) | I'm joining OpenAI emerged as a notable AI industry update |
