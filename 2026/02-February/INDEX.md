@@ -1,6 +1,6 @@
 # AI Updates — February 2026
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2026-02-16](./2026-02-16.md) | Jemini launched for gemini for the Epstein Files |
 | [2026-02-17](./2026-02-17.md) | Anthropic released Claude Sonnet 4.6 balancing frontier coding quality with lower API pricing |
 | [2026-02-20](./2026-02-20.md) | The path to ubiquitous AI (17k tokens/sec) emerged as a notable AI industry update |
+| [2026-02-21](./2026-02-21.md) | How Taalas "prints" LLM onto a chip? emerged as a notable AI industry update |
