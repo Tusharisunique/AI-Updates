@@ -1,6 +1,6 @@
 # AI Updates — February 2026
 
-Logged days: **12**
+Logged days: **13**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -16,3 +16,4 @@ Logged days: **12**
 | [2026-02-17](./2026-02-17.md) | Anthropic released Claude Sonnet 4.6 balancing frontier coding quality with lower API pricing |
 | [2026-02-20](./2026-02-20.md) | The path to ubiquitous AI (17k tokens/sec) emerged as a notable AI industry update |
 | [2026-02-21](./2026-02-21.md) | How Taalas "prints" LLM onto a chip? emerged as a notable AI industry update |
+| [2026-02-22](./2026-02-22.md) | Ollama added multi-model memory pooling to keep concurrent local embedding and chat models w |
