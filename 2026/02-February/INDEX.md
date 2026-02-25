@@ -1,6 +1,6 @@
 # AI Updates — February 2026
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2026-02-22](./2026-02-22.md) | Ollama added multi-model memory pooling to keep concurrent local embedding and chat models w |
 | [2026-02-23](./2026-02-23.md) | Ladybird adopts Rust, with help from AI emerged as a notable AI industry update |
 | [2026-02-24](./2026-02-24.md) | OpenAI, the US government and Persona built an identity surveillance machine |
+| [2026-02-25](./2026-02-25.md) | Google API keys weren't secrets, but then Gemini changed the rules emerged as a notable AI i |
