@@ -1,6 +1,6 @@
 # AI Updates — February 2026
 
-Logged days: **16**
+Logged days: **17**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -20,3 +20,4 @@ Logged days: **16**
 | [2026-02-23](./2026-02-23.md) | Ladybird adopts Rust, with help from AI emerged as a notable AI industry update |
 | [2026-02-24](./2026-02-24.md) | OpenAI, the US government and Persona built an identity surveillance machine |
 | [2026-02-25](./2026-02-25.md) | Google API keys weren't secrets, but then Gemini changed the rules emerged as a notable AI i |
+| [2026-02-26](./2026-02-26.md) | VLLM introduced unified KV-cache offloading across NVMe and host RAM for multi-turn agents |
