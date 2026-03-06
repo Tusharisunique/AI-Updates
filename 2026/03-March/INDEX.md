@@ -1,6 +1,6 @@
 # AI Updates — March 2026
 
-Logged days: **4**
+Logged days: **5**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -8,3 +8,4 @@ Logged days: **4**
 | [2026-03-03](./2026-03-03.md) | Claude's Cycles emerged as a notable AI industry update |
 | [2026-03-04](./2026-03-04.md) | OpenAI shipped GPT-5.4 unifying computer use, tool search, and 1M-token enterprise workflows |
 | [2026-03-05](./2026-03-05.md) | The L in "LLM" Stands for Lying emerged as a notable AI industry update |
+| [2026-03-06](./2026-03-06.md) | Hardening Firefox with Anthropic's Red Team emerged as a notable AI industry update |
