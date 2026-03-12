@@ -1,6 +1,6 @@
 # AI Updates — March 2026
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -11,3 +11,4 @@ Logged days: **7**
 | [2026-03-06](./2026-03-06.md) | Hardening Firefox with Anthropic's Red Team emerged as a notable AI industry update |
 | [2026-03-08](./2026-03-08.md) | Oracle may slash up to 30k jobs to fund AI data-centers as US banks retreat emerged as a not |
 | [2026-03-11](./2026-03-11.md) | Don't post generated/AI-edited comments |
+| [2026-03-12](./2026-03-12.md) | Innocent woman jailed after being misidentified using AI facial recognition emerged as a not |
