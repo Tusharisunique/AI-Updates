@@ -1,16 +1,17 @@
 # AI Updates — March 2026
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-03-02](./2026-03-02.md) | Meta's AI smart glasses and data privacy concerns emerged as a notable AI industry update |
-| [2026-03-03](./2026-03-03.md) | Claude's Cycles emerged as a notable AI industry update |
-| [2026-03-04](./2026-03-04.md) | OpenAI shipped GPT-5.4 unifying computer use, tool search, and 1M-token enterprise workflows |
-| [2026-03-05](./2026-03-05.md) | The L in "LLM" Stands for Lying emerged as a notable AI industry update |
-| [2026-03-06](./2026-03-06.md) | Hardening Firefox with Anthropic's Red Team emerged as a notable AI industry update |
-| [2026-03-08](./2026-03-08.md) | Oracle may slash up to 30k jobs to fund AI data-centers as US banks retreat emerged as a not |
-| [2026-03-11](./2026-03-11.md) | Don't post generated/AI-edited comments |
-| [2026-03-12](./2026-03-12.md) | Innocent woman jailed after being misidentified using AI facial recognition emerged as a not |
-| [2026-03-13](./2026-03-13.md) | Can I run AI locally |
-| [2026-03-16](./2026-03-16.md) | How I write software with LLMs emerged as a notable AI industry update |
+| [2026-03-02](./2026-03-02.md) | Meta's AI smart glasses and data privacy concerns emerged as a notable AI industry update. |
+| [2026-03-03](./2026-03-03.md) | Claude's Cycles emerged as a notable AI industry update. |
+| [2026-03-04](./2026-03-04.md) | OpenAI shipped GPT-5.4 unifying computer use, tool search, and 1M-token enterprise workflows. |
+| [2026-03-05](./2026-03-05.md) | The L in "LLM" Stands for Lying emerged as a notable AI industry update. |
+| [2026-03-06](./2026-03-06.md) | Hardening Firefox with Anthropic's Red Team emerged as a notable AI industry update. |
+| [2026-03-08](./2026-03-08.md) | Oracle may slash up to 30k jobs to fund AI data-centers as US banks retreat emerged as a not... |
+| [2026-03-11](./2026-03-11.md) | Don't post generated/AI-edited comments. |
+| [2026-03-12](./2026-03-12.md) | Innocent woman jailed after being misidentified using AI facial recognition emerged as a not... |
+| [2026-03-13](./2026-03-13.md) | Can I run AI locally. |
+| [2026-03-16](./2026-03-16.md) | How I write software with LLMs emerged as a notable AI industry update. |
+| [2026-03-17](./2026-03-17.md) | Mistral AI Releases Forge. |
