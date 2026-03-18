@@ -1,6 +1,6 @@
 # AI Updates — March 2026
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2026-03-13](./2026-03-13.md) | Can I run AI locally. |
 | [2026-03-16](./2026-03-16.md) | How I write software with LLMs emerged as a notable AI industry update. |
 | [2026-03-17](./2026-03-17.md) | Mistral AI Releases Forge. |
+| [2026-03-18](./2026-03-18.md) | AI coding is gambling. |
