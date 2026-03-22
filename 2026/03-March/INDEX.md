@@ -1,6 +1,6 @@
 # AI Updates — March 2026
 
-Logged days: **12**
+Logged days: **13**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -16,3 +16,4 @@ Logged days: **12**
 | [2026-03-16](./2026-03-16.md) | How I write software with LLMs emerged as a notable AI industry update. |
 | [2026-03-17](./2026-03-17.md) | Mistral AI Releases Forge. |
 | [2026-03-18](./2026-03-18.md) | AI coding is gambling. |
+| [2026-03-22](./2026-03-22.md) | What young workers are doing to AI-proof themselves. |
