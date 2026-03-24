@@ -1,6 +1,6 @@
 # AI Updates — March 2026
 
-Logged days: **14**
+Logged days: **15**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -18,3 +18,4 @@ Logged days: **14**
 | [2026-03-18](./2026-03-18.md) | AI coding is gambling |
 | [2026-03-22](./2026-03-22.md) | What young workers are doing to AI-proof themselves |
 | [2026-03-23](./2026-03-23.md) | IPhone 17 Pro Demonstrated Running a 400B LLM emerged as a notable AI industry update |
+| [2026-03-24](./2026-03-24.md) | Cursor introduced deterministic replay traces for debugging multi-step coding agent edits |
