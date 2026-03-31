@@ -1,6 +1,6 @@
 # AI Updates — March 2026
 
-Logged days: **18**
+Logged days: **19**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -22,3 +22,4 @@ Logged days: **18**
 | [2026-03-25](./2026-03-25.md) | TurboQuant introduced redefining AI efficiency with extreme compression. |
 | [2026-03-28](./2026-03-28.md) | AI overly affirms users asking for personal advice emerged as a notable AI industry update. |
 | [2026-03-29](./2026-03-29.md) | ArXiv cs.LG benchmarks highlighted verifiable reward shaping for autonomous terminal tasks. |
+| [2026-03-31](./2026-03-31.md) | Claude Code's source code has been leaked via a map file in their NPM registry. |
