@@ -1,6 +1,6 @@
 # AI Updates — April 2026
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -10,3 +10,4 @@ Logged days: **6**
 | [2026-04-08](./2026-04-08.md) | Meta published open evaluation datasets for multilingual multimodal reasoning under low comp |
 | [2026-04-09](./2026-04-09.md) | Claude mixes up who said what |
 | [2026-04-10](./2026-04-10.md) | AI assistance when contributing to the Linux kernel emerged as a notable AI industry update |
+| [2026-04-11](./2026-04-11.md) | Exploiting the most prominent AI agent benchmarks emerged as a notable AI industry update |
