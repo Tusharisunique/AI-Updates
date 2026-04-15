@@ -1,13 +1,14 @@
 # AI Updates — April 2026
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-04-01](./2026-04-01.md) | Claude Code Unpacked introduced A visual guide |
-| [2026-04-06](./2026-04-06.md) | Issue: Claude Code is unusable for complex engineering tasks with Feb updates |
-| [2026-04-07](./2026-04-07.md) | Project Glasswing introduced securing critical software for the AI era |
-| [2026-04-08](./2026-04-08.md) | Meta published open evaluation datasets for multilingual multimodal reasoning under low comp |
-| [2026-04-09](./2026-04-09.md) | Claude mixes up who said what |
-| [2026-04-10](./2026-04-10.md) | AI assistance when contributing to the Linux kernel emerged as a notable AI industry update |
-| [2026-04-11](./2026-04-11.md) | Exploiting the most prominent AI agent benchmarks emerged as a notable AI industry update |
+| [2026-04-01](./2026-04-01.md) | Claude Code Unpacked introduced A visual guide. |
+| [2026-04-06](./2026-04-06.md) | Issue: Claude Code is unusable for complex engineering tasks with Feb updates. |
+| [2026-04-07](./2026-04-07.md) | Project Glasswing introduced securing critical software for the AI era. |
+| [2026-04-08](./2026-04-08.md) | Meta published open evaluation datasets for multilingual multimodal reasoning under low comp... |
+| [2026-04-09](./2026-04-09.md) | Claude mixes up who said what. |
+| [2026-04-10](./2026-04-10.md) | AI assistance when contributing to the Linux kernel emerged as a notable AI industry update. |
+| [2026-04-11](./2026-04-11.md) | Exploiting the most prominent AI agent benchmarks emerged as a notable AI industry update. |
+| [2026-04-15](./2026-04-15.md) | Are the costs of AI agents also rising exponentially. |
