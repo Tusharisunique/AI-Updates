@@ -1,6 +1,6 @@
 # AI Updates — April 2026
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -14,3 +14,4 @@ Logged days: **10**
 | [2026-04-15](./2026-04-15.md) | Are the costs of AI agents also rising exponentially |
 | [2026-04-16](./2026-04-16.md) | Qwen3.6-35B-A3B: Agentic coding power, now open to all |
 | [2026-04-17](./2026-04-17.md) | Claude Design emerged as a notable AI industry update |
+| [2026-04-21](./2026-04-21.md) | SpaceX says it has agreement to acquire Cursor for $60B |
