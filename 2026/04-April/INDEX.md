@@ -1,6 +1,6 @@
 # AI Updates — April 2026
 
-Logged days: **13**
+Logged days: **14**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -17,3 +17,4 @@ Logged days: **13**
 | [2026-04-21](./2026-04-21.md) | SpaceX says it has agreement to acquire Cursor for $60B |
 | [2026-04-22](./2026-04-22.md) | Scoring Show HN submissions for AI design patterns |
 | [2026-04-23](./2026-04-23.md) | An update on recent Claude Code quality reports emerged as a notable AI industry update |
+| [2026-04-24](./2026-04-24.md) | GitHub Copilot added usage-transparent AI credit metering across enterprise IDE and CLI surf |
