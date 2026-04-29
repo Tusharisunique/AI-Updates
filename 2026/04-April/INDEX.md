@@ -1,6 +1,6 @@
 # AI Updates — April 2026
 
-Logged days: **16**
+Logged days: **17**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -20,3 +20,4 @@ Logged days: **16**
 | [2026-04-24](./2026-04-24.md) | GitHub Copilot added usage-transparent AI credit metering across enterprise IDE and CLI surf |
 | [2026-04-27](./2026-04-27.md) | Microsoft and OpenAI end their exclusive and revenue-sharing deal emerged as a notable AI in |
 | [2026-04-28](./2026-04-28.md) | DeepSeek published architectural notes on high-throughput MoE all-to-all communication overlap |
+| [2026-04-29](./2026-04-29.md) | Cursor Camp emerged as a notable AI industry update |
