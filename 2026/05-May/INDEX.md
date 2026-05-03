@@ -1,7 +1,8 @@
 # AI Updates — May 2026
 
-Logged days: **1**
+Logged days: **2**
 
 | Date | Lead Highlight |
 | --- | --- |
 | [2026-05-02](./2026-05-02.md) | VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage emerged as a not... |
+| [2026-05-03](./2026-05-03.md) | DeepClaude introduced claude Code agent loop with DeepSeek V4 Pro. |
