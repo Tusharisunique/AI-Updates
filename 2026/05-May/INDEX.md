@@ -1,11 +1,12 @@
 # AI Updates — May 2026
 
-Logged days: **5**
+Logged days: **6**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-05-02](./2026-05-02.md) | VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage emerged as a not... |
-| [2026-05-03](./2026-05-03.md) | DeepClaude introduced claude Code agent loop with DeepSeek V4 Pro. |
-| [2026-05-04](./2026-05-04.md) | How OpenAI delivers low-latency voice AI at scale emerged as a notable AI industry update. |
-| [2026-05-07](./2026-05-07.md) | AI slop is killing online communities. |
-| [2026-05-08](./2026-05-08.md) | AI is breaking two vulnerability cultures. |
+| [2026-05-02](./2026-05-02.md) | VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage emerged as a not |
+| [2026-05-03](./2026-05-03.md) | DeepClaude introduced claude Code agent loop with DeepSeek V4 Pro |
+| [2026-05-04](./2026-05-04.md) | How OpenAI delivers low-latency voice AI at scale emerged as a notable AI industry update |
+| [2026-05-07](./2026-05-07.md) | AI slop is killing online communities |
+| [2026-05-08](./2026-05-08.md) | AI is breaking two vulnerability cultures |
+| [2026-05-09](./2026-05-09.md) | Using Claude Code introduced the unreasonable effectiveness of HTML |
