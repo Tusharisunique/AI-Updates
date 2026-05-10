@@ -1,6 +1,6 @@
 # AI Updates — May 2026
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -10,3 +10,4 @@ Logged days: **6**
 | [2026-05-07](./2026-05-07.md) | AI slop is killing online communities. |
 | [2026-05-08](./2026-05-08.md) | AI is breaking two vulnerability cultures. |
 | [2026-05-09](./2026-05-09.md) | Using Claude Code introduced the unreasonable effectiveness of HTML. |
+| [2026-05-10](./2026-05-10.md) | Local AI needs to be the norm emerged as a notable AI industry update. |
