@@ -1,6 +1,6 @@
 # AI Updates — May 2026
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -13,3 +13,4 @@ Logged days: **9**
 | [2026-05-10](./2026-05-10.md) | Local AI needs to be the norm emerged as a notable AI industry update |
 | [2026-05-12](./2026-05-12.md) | Needle launched for we Distilled Gemini Tool Calling into a 26M Model |
 | [2026-05-13](./2026-05-13.md) | The US is winning the AI race where it matters most: commercialization |
+| [2026-05-14](./2026-05-14.md) | AI is making me dumb |
