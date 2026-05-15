@@ -1,6 +1,6 @@
 # AI Updates — May 2026
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -14,3 +14,4 @@ Logged days: **10**
 | [2026-05-12](./2026-05-12.md) | Needle launched for we Distilled Gemini Tool Calling into a 26M Model |
 | [2026-05-13](./2026-05-13.md) | The US is winning the AI race where it matters most: commercialization |
 | [2026-05-14](./2026-05-14.md) | AI is making me dumb |
+| [2026-05-15](./2026-05-15.md) | I believe there are entire companies right now under AI psychosis |
