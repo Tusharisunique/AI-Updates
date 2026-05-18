@@ -1,19 +1,20 @@
 # AI Updates — May 2026
 
-Logged days: **13**
+Logged days: **14**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-05-02](./2026-05-02.md) | VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage emerged as a not |
-| [2026-05-03](./2026-05-03.md) | DeepClaude introduced claude Code agent loop with DeepSeek V4 Pro |
-| [2026-05-04](./2026-05-04.md) | How OpenAI delivers low-latency voice AI at scale emerged as a notable AI industry update |
-| [2026-05-07](./2026-05-07.md) | AI slop is killing online communities |
-| [2026-05-08](./2026-05-08.md) | AI is breaking two vulnerability cultures |
-| [2026-05-09](./2026-05-09.md) | Using Claude Code introduced the unreasonable effectiveness of HTML |
-| [2026-05-10](./2026-05-10.md) | Local AI needs to be the norm emerged as a notable AI industry update |
-| [2026-05-12](./2026-05-12.md) | Needle launched for we Distilled Gemini Tool Calling into a 26M Model |
-| [2026-05-13](./2026-05-13.md) | The US is winning the AI race where it matters most: commercialization |
-| [2026-05-14](./2026-05-14.md) | AI is making me dumb |
-| [2026-05-15](./2026-05-15.md) | I believe there are entire companies right now under AI psychosis |
-| [2026-05-16](./2026-05-16.md) | Alibaba Qwen team released upgraded open-weight multimodal models with native GUI grounding |
-| [2026-05-17](./2026-05-17.md) | I don't think AI will make your processes go faster |
+| [2026-05-02](./2026-05-02.md) | VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage emerged as a not... |
+| [2026-05-03](./2026-05-03.md) | DeepClaude introduced claude Code agent loop with DeepSeek V4 Pro. |
+| [2026-05-04](./2026-05-04.md) | How OpenAI delivers low-latency voice AI at scale emerged as a notable AI industry update. |
+| [2026-05-07](./2026-05-07.md) | AI slop is killing online communities. |
+| [2026-05-08](./2026-05-08.md) | AI is breaking two vulnerability cultures. |
+| [2026-05-09](./2026-05-09.md) | Using Claude Code introduced the unreasonable effectiveness of HTML. |
+| [2026-05-10](./2026-05-10.md) | Local AI needs to be the norm emerged as a notable AI industry update. |
+| [2026-05-12](./2026-05-12.md) | Needle launched for we Distilled Gemini Tool Calling into a 26M Model. |
+| [2026-05-13](./2026-05-13.md) | The US is winning the AI race where it matters most: commercialization. |
+| [2026-05-14](./2026-05-14.md) | AI is making me dumb. |
+| [2026-05-15](./2026-05-15.md) | I believe there are entire companies right now under AI psychosis. |
+| [2026-05-16](./2026-05-16.md) | Alibaba Qwen team released upgraded open-weight multimodal models with native GUI grounding. |
+| [2026-05-17](./2026-05-17.md) | I don't think AI will make your processes go faster. |
+| [2026-05-18](./2026-05-18.md) | Elon Musk has lost his lawsuit against Sam Altman and OpenAI. |
