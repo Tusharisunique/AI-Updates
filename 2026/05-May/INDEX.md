@@ -1,6 +1,6 @@
 # AI Updates — May 2026
 
-Logged days: **14**
+Logged days: **15**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -18,3 +18,4 @@ Logged days: **14**
 | [2026-05-16](./2026-05-16.md) | Alibaba Qwen team released upgraded open-weight multimodal models with native GUI grounding. |
 | [2026-05-17](./2026-05-17.md) | I don't think AI will make your processes go faster. |
 | [2026-05-18](./2026-05-18.md) | Elon Musk has lost his lawsuit against Sam Altman and OpenAI. |
+| [2026-05-20](./2026-05-20.md) | An OpenAI model has disproved a central conjecture in discrete geometry. |
