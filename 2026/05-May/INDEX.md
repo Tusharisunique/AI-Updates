@@ -1,6 +1,6 @@
 # AI Updates — May 2026
 
-Logged days: **16**
+Logged days: **17**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -20,3 +20,4 @@ Logged days: **16**
 | [2026-05-18](./2026-05-18.md) | Elon Musk has lost his lawsuit against Sam Altman and OpenAI |
 | [2026-05-20](./2026-05-20.md) | An OpenAI model has disproved a central conjecture in discrete geometry |
 | [2026-05-21](./2026-05-21.md) | VLLM expanded native support for speculative verification across heterogeneous GPU topologies |
+| [2026-05-22](./2026-05-22.md) | Steve Wozniak cheered after telling students they have AI - actual intelligence |
