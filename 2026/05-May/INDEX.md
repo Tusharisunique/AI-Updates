@@ -1,6 +1,6 @@
 # AI Updates — May 2026
 
-Logged days: **17**
+Logged days: **18**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -21,3 +21,4 @@ Logged days: **17**
 | [2026-05-20](./2026-05-20.md) | An OpenAI model has disproved a central conjecture in discrete geometry |
 | [2026-05-21](./2026-05-21.md) | VLLM expanded native support for speculative verification across heterogeneous GPU topologies |
 | [2026-05-22](./2026-05-22.md) | Steve Wozniak cheered after telling students they have AI - actual intelligence |
+| [2026-05-23](./2026-05-23.md) | Is AI Profitable Yet |
