@@ -1,6 +1,6 @@
 # AI Updates — May 2026
 
-Logged days: **20**
+Logged days: **21**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -24,3 +24,4 @@ Logged days: **20**
 | [2026-05-23](./2026-05-23.md) | Is AI Profitable Yet |
 | [2026-05-26](./2026-05-26.md) | PyTorch Foundation announced cross-vendor Triton kernel conformance test suites |
 | [2026-05-27](./2026-05-27.md) | I'm Tired of Talking to AI emerged as a notable AI industry update |
+| [2026-05-28](./2026-05-28.md) | Disagreement among frontier LLMs on real-world fact-checks emerged as a notable AI industry |
