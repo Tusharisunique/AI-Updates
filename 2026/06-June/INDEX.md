@@ -1,9 +1,10 @@
 # AI Updates — June 2026
 
-Logged days: **3**
+Logged days: **4**
 
 | Date | Lead Highlight |
 | --- | --- |
 | [2026-06-01](./2026-06-01.md) | Can the stockmarket swallow Anthropic, SpaceX and OpenAI. |
 | [2026-06-02](./2026-06-02.md) | AI outperforms law professors in Stanford Law study emerged as a notable AI industry update. |
 | [2026-06-03](./2026-06-03.md) | How LLMs work emerged as a notable AI industry update. |
+| [2026-06-04](./2026-06-04.md) | OpenAI expanded enterprise compliance controls and audit logging for autonomous Codex tasks. |
