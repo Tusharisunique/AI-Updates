@@ -1,12 +1,13 @@
 # AI Updates — June 2026
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-06-01](./2026-06-01.md) | Can the stockmarket swallow Anthropic, SpaceX and OpenAI. |
-| [2026-06-02](./2026-06-02.md) | AI outperforms law professors in Stanford Law study emerged as a notable AI industry update. |
-| [2026-06-03](./2026-06-03.md) | How LLMs work emerged as a notable AI industry update. |
-| [2026-06-04](./2026-06-04.md) | OpenAI expanded enterprise compliance controls and audit logging for autonomous Codex tasks. |
-| [2026-06-05](./2026-06-05.md) | Did Claude increase bugs in rsync. |
-| [2026-06-06](./2026-06-06.md) | S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic emerged as a notable AI... |
+| [2026-06-01](./2026-06-01.md) | Can the stockmarket swallow Anthropic, SpaceX and OpenAI |
+| [2026-06-02](./2026-06-02.md) | AI outperforms law professors in Stanford Law study emerged as a notable AI industry update |
+| [2026-06-03](./2026-06-03.md) | How LLMs work emerged as a notable AI industry update |
+| [2026-06-04](./2026-06-04.md) | OpenAI expanded enterprise compliance controls and audit logging for autonomous Codex tasks |
+| [2026-06-05](./2026-06-05.md) | Did Claude increase bugs in rsync |
+| [2026-06-06](./2026-06-06.md) | S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic emerged as a notable AI |
+| [2026-06-09](./2026-06-09.md) | Claude Fable 5 emerged as a notable AI industry update |
