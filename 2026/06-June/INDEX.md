@@ -1,6 +1,6 @@
 # AI Updates — June 2026
 
-Logged days: **8**
+Logged days: **9**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -12,3 +12,4 @@ Logged days: **8**
 | [2026-06-06](./2026-06-06.md) | S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic emerged as a notable AI |
 | [2026-06-09](./2026-06-09.md) | Claude Fable 5 emerged as a notable AI industry update |
 | [2026-06-10](./2026-06-10.md) | Mistral AI published open-weight multilingual speech-to-text models for low-latency streaming |
+| [2026-06-11](./2026-06-11.md) | AI agent runs amok in Fedora and elsewhere |
