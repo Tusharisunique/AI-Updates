@@ -1,6 +1,6 @@
 # AI Updates — June 2026
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -14,3 +14,4 @@ Logged days: **10**
 | [2026-06-10](./2026-06-10.md) | Mistral AI published open-weight multilingual speech-to-text models for low-latency streaming. |
 | [2026-06-11](./2026-06-11.md) | AI agent runs amok in Fedora and elsewhere. |
 | [2026-06-14](./2026-06-14.md) | Not everyone is using AI for everything. |
+| [2026-06-15](./2026-06-15.md) | Hugging Face Transformers shipped zero-copy safetensors loading optimizations for distribute... |
