@@ -1,6 +1,6 @@
 # AI Updates — June 2026
 
-Logged days: **13**
+Logged days: **14**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -17,3 +17,4 @@ Logged days: **13**
 | [2026-06-15](./2026-06-15.md) | Hugging Face Transformers shipped zero-copy safetensors loading optimizations for distribute |
 | [2026-06-16](./2026-06-16.md) | SpaceX to buy Cursor for $60B emerged as a notable AI industry update |
 | [2026-06-18](./2026-06-18.md) | DeepSeek Introduces Vision |
+| [2026-06-19](./2026-06-19.md) | Norway imposes near ban on AI in elementary school emerged as a notable AI industry update |
