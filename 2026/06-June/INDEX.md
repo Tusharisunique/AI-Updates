@@ -1,6 +1,6 @@
 # AI Updates — June 2026
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2026-06-18](./2026-06-18.md) | DeepSeek Introduces Vision. |
 | [2026-06-19](./2026-06-19.md) | Norway imposes near ban on AI in elementary school emerged as a notable AI industry update. |
 | [2026-06-20](./2026-06-20.md) | Temporary Cloudflare accounts for AI agents emerged as a notable AI industry update. |
+| [2026-06-24](./2026-06-24.md) | OpenAI unveils its first custom chip, built by Broadcom. |
