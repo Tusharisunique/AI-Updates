@@ -1,6 +1,6 @@
 # AI Updates — June 2026
 
-Logged days: **17**
+Logged days: **18**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -21,3 +21,4 @@ Logged days: **17**
 | [2026-06-20](./2026-06-20.md) | Temporary Cloudflare accounts for AI agents emerged as a notable AI industry update |
 | [2026-06-24](./2026-06-24.md) | OpenAI unveils its first custom chip, built by Broadcom |
 | [2026-06-25](./2026-06-25.md) | Ford AI hiccups push carmaker to rehire 'gray beard' inspectors emerged as a notable AI indu |
+| [2026-06-26](./2026-06-26.md) | U.S. allows Anthropic to release Mythos AI to 'trusted' US organizations |
