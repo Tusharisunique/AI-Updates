@@ -1,6 +1,6 @@
 # AI Updates — June 2026
 
-Logged days: **19**
+Logged days: **20**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -23,3 +23,4 @@ Logged days: **19**
 | [2026-06-25](./2026-06-25.md) | Ford AI hiccups push carmaker to rehire 'gray beard' inspectors emerged as a notable AI indu... |
 | [2026-06-26](./2026-06-26.md) | U.S. allows Anthropic to release Mythos AI to 'trusted' US organizations. |
 | [2026-06-27](./2026-06-27.md) | ArXiv cs.AI surveys benchmarked trajectory-aware grading for long-horizon software agents. |
+| [2026-06-29](./2026-06-29.md) | Qwen 3.6 27B is the sweet spot for local development. |
