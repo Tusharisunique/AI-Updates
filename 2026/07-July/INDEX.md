@@ -1,10 +1,11 @@
 # AI Updates — July 2026
 
-Logged days: **4**
+Logged days: **5**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-07-01](./2026-07-01.md) | Godot will no longer accept AI-authored code contributions. |
-| [2026-07-02](./2026-07-02.md) | Protect your right to run local AI. |
-| [2026-07-03](./2026-07-03.md) | Jamesob's guide to running SOTA LLMs locally emerged as a notable AI industry update. |
-| [2026-07-04](./2026-07-04.md) | AI has torched the market for junior programmers. |
+| [2026-07-01](./2026-07-01.md) | Godot will no longer accept AI-authored code contributions |
+| [2026-07-02](./2026-07-02.md) | Protect your right to run local AI |
+| [2026-07-03](./2026-07-03.md) | Jamesob's guide to running SOTA LLMs locally emerged as a notable AI industry update |
+| [2026-07-04](./2026-07-04.md) | AI has torched the market for junior programmers |
+| [2026-07-07](./2026-07-07.md) | We charge $10k a week to delete AI-generated code emerged as a notable AI industry update |
