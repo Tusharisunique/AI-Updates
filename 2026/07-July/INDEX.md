@@ -1,6 +1,6 @@
 # AI Updates — July 2026
 
-Logged days: **5**
+Logged days: **6**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -9,3 +9,4 @@ Logged days: **5**
 | [2026-07-03](./2026-07-03.md) | Jamesob's guide to running SOTA LLMs locally emerged as a notable AI industry update |
 | [2026-07-04](./2026-07-04.md) | AI has torched the market for junior programmers |
 | [2026-07-07](./2026-07-07.md) | We charge $10k a week to delete AI-generated code emerged as a notable AI industry update |
+| [2026-07-08](./2026-07-08.md) | GitLost introduced we Tricked GitHub's AI Agent into Leaking Private Repos |
