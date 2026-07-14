@@ -1,6 +1,6 @@
 # AI Updates — July 2026
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -11,3 +11,4 @@ Logged days: **7**
 | [2026-07-07](./2026-07-07.md) | We charge $10k a week to delete AI-generated code emerged as a notable AI industry update |
 | [2026-07-08](./2026-07-08.md) | GitLost introduced we Tricked GitHub's AI Agent into Leaking Private Repos |
 | [2026-07-13](./2026-07-13.md) | Zig Creator Calls Spade a Spade, Anthropic Blows Smoke emerged as a notable AI industry update |
+| [2026-07-14](./2026-07-14.md) | How to stop Claude from saying load-bearing emerged as a notable AI industry update |
