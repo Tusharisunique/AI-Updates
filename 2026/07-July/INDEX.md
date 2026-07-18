@@ -1,6 +1,6 @@
 # AI Updates — July 2026
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2026-07-15](./2026-07-15.md) | I tricked Claude into leaking your deepest, darkest secrets emerged as a notable AI industry |
 | [2026-07-16](./2026-07-16.md) | $100 AI Music Video: Claude Fable 5 vs. GPT-5.6 Sol emerged as a notable AI industry update |
 | [2026-07-17](./2026-07-17.md) | Ollama introduced native MCP server bridging for local open-weight models |
+| [2026-07-18](./2026-07-18.md) | NYC may require landlords and realtors to disclose the use of AI in listings emerged as a no |
