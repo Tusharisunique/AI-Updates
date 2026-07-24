@@ -1,6 +1,6 @@
 # AI Updates — July 2026
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2026-07-19](./2026-07-19.md) | Qwen 3.8 emerged as a notable AI industry update |
 | [2026-07-22](./2026-07-22.md) | Are AI labs pelicanmaxxing |
 | [2026-07-23](./2026-07-23.md) | DeepSeek released updated distillation checkpoints targeting fast single-GPU code completion |
+| [2026-07-24](./2026-07-24.md) | Be skeptical of OpenAI's rogue hacker agent story emerged as a notable AI industry update |
