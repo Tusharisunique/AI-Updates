@@ -1,6 +1,6 @@
 # AI Updates — July 2026
 
-Logged days: **17**
+Logged days: **18**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -21,3 +21,4 @@ Logged days: **17**
 | [2026-07-23](./2026-07-23.md) | DeepSeek released updated distillation checkpoints targeting fast single-GPU code completion |
 | [2026-07-24](./2026-07-24.md) | Be skeptical of OpenAI's rogue hacker agent story emerged as a notable AI industry update |
 | [2026-07-25](./2026-07-25.md) | The new rules of context engineering for Claude 5 generation models emerged as a notable AI |
+| [2026-07-28](./2026-07-28.md) | Discovering Cryptographic Weaknesses with Claude emerged as a notable AI industry update |
