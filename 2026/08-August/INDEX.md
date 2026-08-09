@@ -1,10 +1,11 @@
 # AI Updates — August 2026
 
-Logged days: **4**
+Logged days: **5**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-08-02](./2026-08-02.md) | My personal AI benchmark introduced "Generate an SVG of a frog with a Habsburg jaw". |
-| [2026-08-03](./2026-08-03.md) | LLMs reward expertise emerged as a notable AI industry update. |
-| [2026-08-04](./2026-08-04.md) | OpenAI rolled out lower-latency voice and multimodal tool streaming in the Realtime API. |
-| [2026-08-05](./2026-08-05.md) | Born Against, or why hobby programming communities are against LLM usage. |
+| [2026-08-02](./2026-08-02.md) | My personal AI benchmark introduced "Generate an SVG of a frog with a Habsburg jaw" |
+| [2026-08-03](./2026-08-03.md) | LLMs reward expertise emerged as a notable AI industry update |
+| [2026-08-04](./2026-08-04.md) | OpenAI rolled out lower-latency voice and multimodal tool streaming in the Realtime API |
+| [2026-08-05](./2026-08-05.md) | Born Against, or why hobby programming communities are against LLM usage |
+| [2026-08-09](./2026-08-09.md) | How I use LLMs to learn complex topics emerged as a notable AI industry update |
