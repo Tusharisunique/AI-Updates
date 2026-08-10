@@ -1,6 +1,6 @@
 # AI Updates — August 2026
 
-Logged days: **5**
+Logged days: **6**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -9,3 +9,4 @@ Logged days: **5**
 | [2026-08-04](./2026-08-04.md) | OpenAI rolled out lower-latency voice and multimodal tool streaming in the Realtime API |
 | [2026-08-05](./2026-08-05.md) | Born Against, or why hobby programming communities are against LLM usage |
 | [2026-08-09](./2026-08-09.md) | How I use LLMs to learn complex topics emerged as a notable AI industry update |
+| [2026-08-10](./2026-08-10.md) | Anthropic expanded Claude Code subagent orchestration for parallel test and lint verification |
