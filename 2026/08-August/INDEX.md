@@ -1,6 +1,6 @@
 # AI Updates — August 2026
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -10,3 +10,4 @@ Logged days: **6**
 | [2026-08-05](./2026-08-05.md) | Born Against, or why hobby programming communities are against LLM usage |
 | [2026-08-09](./2026-08-09.md) | How I use LLMs to learn complex topics emerged as a notable AI industry update |
 | [2026-08-10](./2026-08-10.md) | Anthropic expanded Claude Code subagent orchestration for parallel test and lint verification |
+| [2026-08-13](./2026-08-13.md) | Gemini 3.7 Flash emerged as a notable AI industry update |
