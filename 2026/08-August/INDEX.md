@@ -1,6 +1,6 @@
 # AI Updates — August 2026
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2026-08-15](./2026-08-15.md) | AI isn't outthinking mathematicians, it's out-remembering them emerged as a notable AI indus |
 | [2026-08-16](./2026-08-16.md) | NVIDIA released updated CUDA Toolkit libraries accelerating FP8 and FP4 inference kernels |
 | [2026-08-17](./2026-08-17.md) | AI;DR (AI; Didn't Read) emerged as a notable AI industry update |
+| [2026-08-21](./2026-08-21.md) | AI companies destroy physical books introduced let's scan rare books before it's too late |
