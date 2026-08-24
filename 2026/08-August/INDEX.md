@@ -1,6 +1,6 @@
 # AI Updates — August 2026
 
-Logged days: **14**
+Logged days: **15**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -18,3 +18,4 @@ Logged days: **14**
 | [2026-08-21](./2026-08-21.md) | AI companies destroy physical books introduced let's scan rare books before it's too late |
 | [2026-08-22](./2026-08-22.md) | LangChain and LangGraph standardized OpenTelemetry spans for multi-agent trace observability |
 | [2026-08-23](./2026-08-23.md) | Anthropic's best AI model struggles to attract users as cheaper tools thrive emerged as a no |
+| [2026-08-24](./2026-08-24.md) | Coding expertise is going to collapse from AI reliance |
