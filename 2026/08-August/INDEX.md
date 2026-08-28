@@ -1,6 +1,6 @@
 # AI Updates — August 2026
 
-Logged days: **16**
+Logged days: **17**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -20,3 +20,4 @@ Logged days: **16**
 | [2026-08-23](./2026-08-23.md) | Anthropic's best AI model struggles to attract users as cheaper tools thrive emerged as a no |
 | [2026-08-24](./2026-08-24.md) | Coding expertise is going to collapse from AI reliance |
 | [2026-08-25](./2026-08-25.md) | OpenAI Jalapeño: Better than Nvidia Blackwell emerged as a notable AI industry update |
+| [2026-08-28](./2026-08-28.md) | Hugging Face Hub added automated license and benchmark provenance checks for open-weight rel |
