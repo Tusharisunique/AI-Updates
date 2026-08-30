@@ -1,6 +1,6 @@
 # AI Updates — August 2026
 
-Logged days: **18**
+Logged days: **19**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -22,3 +22,4 @@ Logged days: **18**
 | [2026-08-25](./2026-08-25.md) | OpenAI Jalapeño: Better than Nvidia Blackwell emerged as a notable AI industry update |
 | [2026-08-28](./2026-08-28.md) | Hugging Face Hub added automated license and benchmark provenance checks for open-weight rel |
 | [2026-08-29](./2026-08-29.md) | Our decision on Cursor following its acquisition by SpaceX emerged as a notable AI industry |
+| [2026-08-30](./2026-08-30.md) | No AI Fridays emerged as a notable AI industry update |
