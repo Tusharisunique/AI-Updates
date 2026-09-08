@@ -1,9 +1,10 @@
 # AI Updates — September 2026
 
-Logged days: **3**
+Logged days: **4**
 
 | Date | Lead Highlight |
 | --- | --- |
 | [2026-09-03](./2026-09-03.md) | Qwen 3.8 27B available on Cerebras at 1500 tokens/s emerged as a notable AI industry update |
 | [2026-09-04](./2026-09-04.md) | Mistral AI introduced refreshed enterprise coding endpoints with repository-level indexing |
 | [2026-09-07](./2026-09-07.md) | Speculative Decoding in vLLM on AMD GPUs emerged as a notable AI industry update |
+| [2026-09-08](./2026-09-08.md) | Mistral raises €3B |
