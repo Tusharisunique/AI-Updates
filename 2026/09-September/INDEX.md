@@ -1,6 +1,6 @@
 # AI Updates — September 2026
 
-Logged days: **5**
+Logged days: **6**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -9,3 +9,4 @@ Logged days: **5**
 | [2026-09-07](./2026-09-07.md) | Speculative Decoding in vLLM on AMD GPUs emerged as a notable AI industry update. |
 | [2026-09-08](./2026-09-08.md) | Mistral raises €3B. |
 | [2026-09-09](./2026-09-09.md) | Claude, change the "Add to Cart" button to blue. |
+| [2026-09-12](./2026-09-12.md) | Nvidia is the central bank of AI. |
