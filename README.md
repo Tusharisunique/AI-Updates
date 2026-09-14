@@ -9,8 +9,8 @@ Curated daily log of AI model releases, research breakthroughs, and developer to
 
 ## Archive Coverage
 
-- **Active Days Logged:** 289
-- **Latest Entry:** 2026-08-24
+- **Active Days Logged:** 302
+- **Latest Entry:** 2026-09-14
 
 | Month | Logged Days | Index |
 | --- | --- | --- |
@@ -28,4 +28,5 @@ Curated daily log of AI model releases, research breakthroughs, and developer to
 | 2026 May | 23 | [2026/05-May](./2026/05-May/INDEX.md) |
 | 2026 June | 21 | [2026/06-June](./2026/06-June/INDEX.md) |
 | 2026 July | 19 | [2026/07-July](./2026/07-July/INDEX.md) |
-| 2026 August | 15 | [2026/08-August](./2026/08-August/INDEX.md) |
+| 2026 August | 20 | [2026/08-August](./2026/08-August/INDEX.md) |
+| 2026 September | 8 | [2026/09-September](./2026/09-September/INDEX.md) |
