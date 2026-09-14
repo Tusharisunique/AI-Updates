@@ -1,6 +1,6 @@
 # AI Updates — September 2026
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -11,3 +11,4 @@ Logged days: **7**
 | [2026-09-09](./2026-09-09.md) | Claude, change the "Add to Cart" button to blue |
 | [2026-09-12](./2026-09-12.md) | Nvidia is the central bank of AI |
 | [2026-09-13](./2026-09-13.md) | Everyone should slow down AI development except for me emerged as a notable AI industry update |
+| [2026-09-14](./2026-09-14.md) | A single firm is behind OpenAI, Anthropic, and Meta hacking scandals |
