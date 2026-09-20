@@ -1,6 +1,6 @@
 # AI Updates — September 2026
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -13,3 +13,4 @@ Logged days: **9**
 | [2026-09-13](./2026-09-13.md) | Everyone should slow down AI development except for me emerged as a notable AI industry update |
 | [2026-09-14](./2026-09-14.md) | A single firm is behind OpenAI, Anthropic, and Meta hacking scandals |
 | [2026-09-15](./2026-09-15.md) | Why I'm still bearish on LLMs after Navier-Stokes emerged as a notable AI industry update |
+| [2026-09-20](./2026-09-20.md) | Qwen Image 2.1 emerged as a notable AI industry update |
