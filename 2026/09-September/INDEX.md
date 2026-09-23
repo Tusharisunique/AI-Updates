@@ -1,6 +1,6 @@
 # AI Updates — September 2026
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -14,3 +14,4 @@ Logged days: **10**
 | [2026-09-14](./2026-09-14.md) | A single firm is behind OpenAI, Anthropic, and Meta hacking scandals |
 | [2026-09-15](./2026-09-15.md) | Why I'm still bearish on LLMs after Navier-Stokes emerged as a notable AI industry update |
 | [2026-09-20](./2026-09-20.md) | Qwen Image 2.1 emerged as a notable AI industry update |
+| [2026-09-23](./2026-09-23.md) | Anthropic published updated safety evaluations covering autonomous computer-use guardrails |
