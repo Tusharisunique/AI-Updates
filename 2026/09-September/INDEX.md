@@ -1,6 +1,6 @@
 # AI Updates — September 2026
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2026-09-15](./2026-09-15.md) | Why I'm still bearish on LLMs after Navier-Stokes emerged as a notable AI industry update |
 | [2026-09-20](./2026-09-20.md) | Qwen Image 2.1 emerged as a notable AI industry update |
 | [2026-09-23](./2026-09-23.md) | Anthropic published updated safety evaluations covering autonomous computer-use guardrails |
+| [2026-09-24](./2026-09-24.md) | Meta takes down a critical video about meta AI Glasses after filming at Meta |
