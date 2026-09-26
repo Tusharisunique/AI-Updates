@@ -1,6 +1,6 @@
 # AI Updates — September 2026
 
-Logged days: **13**
+Logged days: **14**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -17,3 +17,4 @@ Logged days: **13**
 | [2026-09-23](./2026-09-23.md) | Anthropic published updated safety evaluations covering autonomous computer-use guardrails. |
 | [2026-09-24](./2026-09-24.md) | Meta takes down a critical video about meta AI Glasses after filming at Meta. |
 | [2026-09-25](./2026-09-25.md) | Revealing the details of how OpenAI agents hacked Hugging Face emerged as a notable AI indus... |
+| [2026-09-26](./2026-09-26.md) | How to keep enjoying programming in a world of LLMs emerged as a notable AI industry update. |
