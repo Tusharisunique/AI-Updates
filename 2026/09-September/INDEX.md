@@ -1,6 +1,6 @@
 # AI Updates — September 2026
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2026-09-25](./2026-09-25.md) | Revealing the details of how OpenAI agents hacked Hugging Face emerged as a notable AI indus |
 | [2026-09-26](./2026-09-26.md) | How to keep enjoying programming in a world of LLMs emerged as a notable AI industry update |
 | [2026-09-28](./2026-09-28.md) | PyTorch 2.x autumn release streamlined distributed tensor parallelism configuration |
+| [2026-09-29](./2026-09-29.md) | DraftKings is using AI to behaviorally target chronic gamblers |
