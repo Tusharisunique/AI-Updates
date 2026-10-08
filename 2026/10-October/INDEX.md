@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **5**
+Logged days: **6**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -9,3 +9,4 @@ Logged days: **5**
 | [2026-10-05](./2026-10-05.md) | OpenAI introduced expanded batch evaluation pipelines for regression-testing agent prompts |
 | [2026-10-06](./2026-10-06.md) | Mistral Large 4 emerged as a notable AI industry update |
 | [2026-10-07](./2026-10-07.md) | Claude Haiku 5.5 emerged as a notable AI industry update |
+| [2026-10-08](./2026-10-08.md) | Why isn't the industry freaking out about DeepSeek 4.1 Flash |
