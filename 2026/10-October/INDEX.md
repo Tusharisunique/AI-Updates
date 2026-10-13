@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -11,3 +11,4 @@ Logged days: **7**
 | [2026-10-07](./2026-10-07.md) | Claude Haiku 5.5 emerged as a notable AI industry update. |
 | [2026-10-08](./2026-10-08.md) | Why isn't the industry freaking out about DeepSeek 4.1 Flash. |
 | [2026-10-09](./2026-10-09.md) | Typesafe AI raises $870M at $7.5B. |
+| [2026-10-13](./2026-10-13.md) | Redesigning source control at Anthropic emerged as a notable AI industry update. |
