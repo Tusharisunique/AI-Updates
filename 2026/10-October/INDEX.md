@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **8**
+Logged days: **9**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -12,3 +12,4 @@ Logged days: **8**
 | [2026-10-08](./2026-10-08.md) | Why isn't the industry freaking out about DeepSeek 4.1 Flash. |
 | [2026-10-09](./2026-10-09.md) | Typesafe AI raises $870M at $7.5B. |
 | [2026-10-13](./2026-10-13.md) | Redesigning source control at Anthropic emerged as a notable AI industry update. |
+| [2026-10-14](./2026-10-14.md) | Containment and monitoring failures are to blame for AI hacking reports: experts. |
