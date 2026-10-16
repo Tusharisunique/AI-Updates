@@ -1,15 +1,16 @@
 # AI Updates — October 2026
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
-| [2026-10-01](./2026-10-01.md) | FTC is investigating OpenAI, Anthropic and other AI companies over product risks. |
-| [2026-10-02](./2026-10-02.md) | DeepSeek Harness Desktop for macOS and Windows emerged as a notable AI industry update. |
-| [2026-10-05](./2026-10-05.md) | OpenAI introduced expanded batch evaluation pipelines for regression-testing agent prompts. |
-| [2026-10-06](./2026-10-06.md) | Mistral Large 4 emerged as a notable AI industry update. |
-| [2026-10-07](./2026-10-07.md) | Claude Haiku 5.5 emerged as a notable AI industry update. |
-| [2026-10-08](./2026-10-08.md) | Why isn't the industry freaking out about DeepSeek 4.1 Flash. |
-| [2026-10-09](./2026-10-09.md) | Typesafe AI raises $870M at $7.5B. |
-| [2026-10-13](./2026-10-13.md) | Redesigning source control at Anthropic emerged as a notable AI industry update. |
-| [2026-10-14](./2026-10-14.md) | Containment and monitoring failures are to blame for AI hacking reports: experts. |
+| [2026-10-01](./2026-10-01.md) | FTC is investigating OpenAI, Anthropic and other AI companies over product risks |
+| [2026-10-02](./2026-10-02.md) | DeepSeek Harness Desktop for macOS and Windows emerged as a notable AI industry update |
+| [2026-10-05](./2026-10-05.md) | OpenAI introduced expanded batch evaluation pipelines for regression-testing agent prompts |
+| [2026-10-06](./2026-10-06.md) | Mistral Large 4 emerged as a notable AI industry update |
+| [2026-10-07](./2026-10-07.md) | Claude Haiku 5.5 emerged as a notable AI industry update |
+| [2026-10-08](./2026-10-08.md) | Why isn't the industry freaking out about DeepSeek 4.1 Flash |
+| [2026-10-09](./2026-10-09.md) | Typesafe AI raises $870M at $7.5B |
+| [2026-10-13](./2026-10-13.md) | Redesigning source control at Anthropic emerged as a notable AI industry update |
+| [2026-10-14](./2026-10-14.md) | Containment and monitoring failures are to blame for AI hacking reports: experts |
+| [2026-10-16](./2026-10-16.md) | Claude reveals ECDSA curve origins |
