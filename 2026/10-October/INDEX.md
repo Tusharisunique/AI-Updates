@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -14,3 +14,4 @@ Logged days: **10**
 | [2026-10-13](./2026-10-13.md) | Redesigning source control at Anthropic emerged as a notable AI industry update |
 | [2026-10-14](./2026-10-14.md) | Containment and monitoring failures are to blame for AI hacking reports: experts |
 | [2026-10-16](./2026-10-16.md) | Claude reveals ECDSA curve origins |
+| [2026-10-17](./2026-10-17.md) | DeepSeek-v4.1-Flash-1017 emerged as a notable AI industry update |
