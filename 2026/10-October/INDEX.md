@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2026-10-14](./2026-10-14.md) | Containment and monitoring failures are to blame for AI hacking reports: experts |
 | [2026-10-16](./2026-10-16.md) | Claude reveals ECDSA curve origins |
 | [2026-10-17](./2026-10-17.md) | DeepSeek-v4.1-Flash-1017 emerged as a notable AI industry update |
+| [2026-10-18](./2026-10-18.md) | DeepSeek researchers published memory-efficient reinforcement learning recipes for math reas |
