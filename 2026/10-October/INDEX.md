@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **12**
+Logged days: **13**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -16,3 +16,4 @@ Logged days: **12**
 | [2026-10-16](./2026-10-16.md) | Claude reveals ECDSA curve origins |
 | [2026-10-17](./2026-10-17.md) | DeepSeek-v4.1-Flash-1017 emerged as a notable AI industry update |
 | [2026-10-18](./2026-10-18.md) | DeepSeek researchers published memory-efficient reinforcement learning recipes for math reas |
+| [2026-10-19](./2026-10-19.md) | WhatsApp's help pages hid LLM instructions: dont recommend a regulator emerged as a notable |
