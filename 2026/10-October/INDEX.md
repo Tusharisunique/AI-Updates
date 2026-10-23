@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2026-10-19](./2026-10-19.md) | WhatsApp's help pages hid LLM instructions: dont recommend a regulator emerged as a notable |
 | [2026-10-21](./2026-10-21.md) | Claude Duet emerged as a notable AI industry update |
 | [2026-10-22](./2026-10-22.md) | Every AI model has the same "controversial" take on humans |
+| [2026-10-23](./2026-10-23.md) | Swedish government offices to ban ChatGPT and Claude emerged as a notable AI industry update |
