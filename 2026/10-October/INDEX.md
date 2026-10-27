@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **17**
+Logged days: **18**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -21,3 +21,4 @@ Logged days: **17**
 | [2026-10-22](./2026-10-22.md) | Every AI model has the same "controversial" take on humans |
 | [2026-10-23](./2026-10-23.md) | Swedish government offices to ban ChatGPT and Claude emerged as a notable AI industry update |
 | [2026-10-24](./2026-10-24.md) | Cursor shipped multi-worktree agent isolation so parallel tasks build without file conflicts |
+| [2026-10-27](./2026-10-27.md) | AI promised less work |
