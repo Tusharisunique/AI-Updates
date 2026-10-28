@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **18**
+Logged days: **19**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -22,3 +22,4 @@ Logged days: **18**
 | [2026-10-23](./2026-10-23.md) | Swedish government offices to ban ChatGPT and Claude emerged as a notable AI industry update |
 | [2026-10-24](./2026-10-24.md) | Cursor shipped multi-worktree agent isolation so parallel tasks build without file conflicts |
 | [2026-10-27](./2026-10-27.md) | AI promised less work |
+| [2026-10-28](./2026-10-28.md) | Gemini 4 Carbon emerged as a notable AI industry update |
