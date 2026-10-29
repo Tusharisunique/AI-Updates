@@ -1,6 +1,6 @@
 # AI Updates — October 2026
 
-Logged days: **19**
+Logged days: **20**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -23,3 +23,4 @@ Logged days: **19**
 | [2026-10-24](./2026-10-24.md) | Cursor shipped multi-worktree agent isolation so parallel tasks build without file conflicts |
 | [2026-10-27](./2026-10-27.md) | AI promised less work |
 | [2026-10-28](./2026-10-28.md) | Gemini 4 Carbon emerged as a notable AI industry update |
+| [2026-10-29](./2026-10-29.md) | We're releasing the weights of Mistral Large 4 emerged as a notable AI industry update |
