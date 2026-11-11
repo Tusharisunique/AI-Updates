@@ -1,6 +1,6 @@
 # AI Updates — November 2026
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -10,3 +10,4 @@ Logged days: **6**
 | [2026-11-08](./2026-11-08.md) | Goldman Sachs is pulling Claude Code from its bankers and traders |
 | [2026-11-09](./2026-11-09.md) | Claude Fable 5.2 and Mythos 5.2 emerged as a notable AI industry update |
 | [2026-11-10](./2026-11-10.md) | AI usage generates a fragile codebase emerged as a notable AI industry update |
+| [2026-11-11](./2026-11-11.md) | My AI agents found an unmapped Maya site |
