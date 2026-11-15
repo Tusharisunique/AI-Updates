@@ -1,6 +1,6 @@
 # AI Updates — November 2026
 
-Logged days: **8**
+Logged days: **9**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -12,3 +12,4 @@ Logged days: **8**
 | [2026-11-10](./2026-11-10.md) | AI usage generates a fragile codebase emerged as a notable AI industry update |
 | [2026-11-11](./2026-11-11.md) | My AI agents found an unmapped Maya site |
 | [2026-11-14](./2026-11-14.md) | Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs emerged as a not |
+| [2026-11-15](./2026-11-15.md) | All AI-generated code should be Open Source |
