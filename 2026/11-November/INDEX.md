@@ -1,6 +1,6 @@
 # AI Updates — November 2026
 
-Logged days: **9**
+Logged days: **10**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -13,3 +13,4 @@ Logged days: **9**
 | [2026-11-11](./2026-11-11.md) | My AI agents found an unmapped Maya site |
 | [2026-11-14](./2026-11-14.md) | Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs emerged as a not |
 | [2026-11-15](./2026-11-15.md) | All AI-generated code should be Open Source |
+| [2026-11-16](./2026-11-16.md) | "Who is Hiring?" postings stuck near 12-year lows as AI reaches half of all jobs |
