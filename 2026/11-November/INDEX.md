@@ -1,6 +1,6 @@
 # AI Updates — November 2026
 
-Logged days: **10**
+Logged days: **11**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -14,3 +14,4 @@ Logged days: **10**
 | [2026-11-14](./2026-11-14.md) | Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs emerged as a not |
 | [2026-11-15](./2026-11-15.md) | All AI-generated code should be Open Source |
 | [2026-11-16](./2026-11-16.md) | "Who is Hiring?" postings stuck near 12-year lows as AI reaches half of all jobs |
+| [2026-11-17](./2026-11-17.md) | Harvard researchers find AI coding agents shifted the bottleneck to code review |
