@@ -1,6 +1,6 @@
 # AI Updates — November 2026
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2026-11-15](./2026-11-15.md) | All AI-generated code should be Open Source |
 | [2026-11-16](./2026-11-16.md) | "Who is Hiring?" postings stuck near 12-year lows as AI reaches half of all jobs |
 | [2026-11-17](./2026-11-17.md) | Harvard researchers find AI coding agents shifted the bottleneck to code review |
+| [2026-11-21](./2026-11-21.md) | ClawDOS launched as An AI coding agent for DOS |
