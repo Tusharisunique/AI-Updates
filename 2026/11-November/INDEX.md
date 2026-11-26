@@ -1,6 +1,6 @@
 # AI Updates — November 2026
 
-Logged days: **14**
+Logged days: **15**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -18,3 +18,4 @@ Logged days: **14**
 | [2026-11-21](./2026-11-21.md) | ClawDOS launched as An AI coding agent for DOS |
 | [2026-11-22](./2026-11-22.md) | 87% of the Anthropic power will come from gas and 11% from coal in 2028 |
 | [2026-11-23](./2026-11-23.md) | OpenAI updated developer SDKs with stricter typed structured-output validation |
+| [2026-11-26](./2026-11-26.md) | AI made self-hosting fun again |
