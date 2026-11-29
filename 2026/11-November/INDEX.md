@@ -1,6 +1,6 @@
 # AI Updates — November 2026
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2026-11-22](./2026-11-22.md) | 87% of the Anthropic power will come from gas and 11% from coal in 2028 |
 | [2026-11-23](./2026-11-23.md) | OpenAI updated developer SDKs with stricter typed structured-output validation |
 | [2026-11-26](./2026-11-26.md) | AI made self-hosting fun again |
+| [2026-11-29](./2026-11-29.md) | ArXiv cs.CL papers focused on verifiable self-play data generation for agentic coding |
