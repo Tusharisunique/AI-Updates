@@ -1,6 +1,6 @@
 # AI Updates — November 2026
 
-Logged days: **16**
+Logged days: **17**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -20,3 +20,4 @@ Logged days: **16**
 | [2026-11-23](./2026-11-23.md) | OpenAI updated developer SDKs with stricter typed structured-output validation |
 | [2026-11-26](./2026-11-26.md) | AI made self-hosting fun again |
 | [2026-11-29](./2026-11-29.md) | ArXiv cs.CL papers focused on verifiable self-play data generation for agentic coding |
+| [2026-11-30](./2026-11-30.md) | People report Claude sabotages any ML-related projects/tasks emerged as a notable AI industr |
