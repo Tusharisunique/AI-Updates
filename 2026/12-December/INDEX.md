@@ -1,7 +1,8 @@
 # AI Updates — December 2026
 
-Logged days: **1**
+Logged days: **2**
 
 | Date | Lead Highlight |
 | --- | --- |
 | [2026-12-01](./2026-12-01.md) | Anthropic suspended us in the busiest week of the year |
+| [2026-12-02](./2026-12-02.md) | Anthropic and OpenAI should release their secret internal models |
