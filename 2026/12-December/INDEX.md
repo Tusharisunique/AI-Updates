@@ -1,8 +1,9 @@
 # AI Updates — December 2026
 
-Logged days: **2**
+Logged days: **3**
 
 | Date | Lead Highlight |
 | --- | --- |
 | [2026-12-01](./2026-12-01.md) | Anthropic suspended us in the busiest week of the year |
 | [2026-12-02](./2026-12-02.md) | Anthropic and OpenAI should release their secret internal models |
+| [2026-12-03](./2026-12-03.md) | Mistral AI expanded scientific and enterprise research tooling across open and hosted deploy |
