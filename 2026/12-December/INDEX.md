@@ -1,6 +1,6 @@
 # AI Updates — December 2026
 
-Logged days: **4**
+Logged days: **5**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -8,3 +8,4 @@ Logged days: **4**
 | [2026-12-02](./2026-12-02.md) | Anthropic and OpenAI should release their secret internal models. |
 | [2026-12-03](./2026-12-03.md) | Mistral AI expanded scientific and enterprise research tooling across open and hosted deploy... |
 | [2026-12-05](./2026-12-05.md) | Joint statement from Anthropic and OpenAI on recent advances in cryptography emerged as a no... |
+| [2026-12-06](./2026-12-06.md) | LLM UI smells and how to avoid them emerged as a notable AI industry update. |
