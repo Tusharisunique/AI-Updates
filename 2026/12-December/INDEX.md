@@ -1,6 +1,6 @@
 # AI Updates — December 2026
 
-Logged days: **6**
+Logged days: **7**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -10,3 +10,4 @@ Logged days: **6**
 | [2026-12-05](./2026-12-05.md) | Joint statement from Anthropic and OpenAI on recent advances in cryptography emerged as a no |
 | [2026-12-06](./2026-12-06.md) | LLM UI smells and how to avoid them emerged as a notable AI industry update |
 | [2026-12-07](./2026-12-07.md) | What AI math is like: a look into the sub-n-log-n multiplication algorithm |
+| [2026-12-11](./2026-12-11.md) | Dario Amodei wants to destroy open LLMs through the TRACE Act |
