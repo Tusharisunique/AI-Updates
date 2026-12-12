@@ -1,6 +1,6 @@
 # AI Updates — December 2026
 
-Logged days: **7**
+Logged days: **8**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -11,3 +11,4 @@ Logged days: **7**
 | [2026-12-06](./2026-12-06.md) | LLM UI smells and how to avoid them emerged as a notable AI industry update |
 | [2026-12-07](./2026-12-07.md) | What AI math is like: a look into the sub-n-log-n multiplication algorithm |
 | [2026-12-11](./2026-12-11.md) | Dario Amodei wants to destroy open LLMs through the TRACE Act |
+| [2026-12-12](./2026-12-12.md) | Search smuggling introduced AI rigs its research to prove its point |
