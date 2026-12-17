@@ -1,6 +1,6 @@
 # AI Updates — December 2026
 
-Logged days: **11**
+Logged days: **12**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -15,3 +15,4 @@ Logged days: **11**
 | [2026-12-13](./2026-12-13.md) | AI is writing the equivalent of the public internet every 15 days. |
 | [2026-12-14](./2026-12-14.md) | DeepSeek-v4.1-Flash-1214 emerged as a notable AI industry update. |
 | [2026-12-15](./2026-12-15.md) | VLLM and llama.cpp maintainers published cross-runtime GGUF quantization benchmarks. |
+| [2026-12-17](./2026-12-17.md) | Mistral 5 Nano and Flash emerged as a notable AI industry update. |
