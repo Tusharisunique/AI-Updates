@@ -1,6 +1,6 @@
 # AI Updates — December 2026
 
-Logged days: **15**
+Logged days: **16**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -19,3 +19,4 @@ Logged days: **15**
 | [2026-12-18](./2026-12-18.md) | Gemini Helium emerged as a notable AI industry update |
 | [2026-12-19](./2026-12-19.md) | Anthropic is becoming one of the greatest threats to scientific freedom |
 | [2026-12-20](./2026-12-20.md) | Goodbye, Anthropic emerged as a notable AI industry update |
+| [2026-12-21](./2026-12-21.md) | Mistral Discovery launched to bring frontier AI workflows directly into scientific research |
