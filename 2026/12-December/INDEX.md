@@ -1,6 +1,6 @@
 # AI Updates — December 2026
 
-Logged days: **19**
+Logged days: **20**
 
 | Date | Lead Highlight |
 | --- | --- |
@@ -23,3 +23,4 @@ Logged days: **19**
 | [2026-12-23](./2026-12-23.md) | Open-source AI coalitions organized policy briefings on open-weight model accessibility. |
 | [2026-12-26](./2026-12-26.md) | Frontier AI arrives in laptop-sized open models approximately 11 months later. |
 | [2026-12-27](./2026-12-27.md) | Japan's word of the year is 'gyurareru', a term for losing your job to AI. |
+| [2026-12-28](./2026-12-28.md) | PlayStation's new policy allows AI training on player-data and no opt out [video emerged as... |
